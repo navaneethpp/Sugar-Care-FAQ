@@ -1,0 +1,268 @@
+{
+  "_how_to_edit": "One block per clinic. Edit text inside quotes only. phones: numbers without spaces. reach_en / reach_ml: how to reach the clinic (leave \"\" if not known). reach_check: true shows a 'please confirm' tag; set false once staff confirm. map: Google Maps link.",
+  "updated": "2026-12-10",
+  "booking": {
+    "call": "7994884799",
+    "whatsapp": "9292025379",
+    "note_en": "Booking for all clinics: call +91 79948 84799 or WhatsApp +91 92920 25379. All clinics are closed on Sunday.",
+    "note_ml": "എല്ലാ ക്ലിനിക്കുകളിലേക്കും ബുക്ക് ചെയ്യാൻ: +91 79948 84799 എന്ന നമ്പറിൽ വിളിക്കുക, അല്ലെങ്കിൽ +91 92920 25379-ൽ വാട്സാപ്പ് ചെയ്യുക. ഞായറാഴ്ച എല്ലാ ക്ലിനിക്കുകളും അവധിയാണ്."
+  },
+  "clinics": [
+    {
+      "id": "padinjarangadi",
+      "name_en": "Padinjarangadi",
+      "name_ml": "പടിഞ്ഞാറങ്ങാടി",
+      "host_en": "Preventify Hospital",
+      "district": "Palakkad",
+      "address_en": "Preventify Hospital, Parakkulam Road, Padinjarangadi",
+      "address_ml": "പ്രിവെന്റിഫൈ ഹോസ്പിറ്റൽ, പറക്കുളം റോഡ്, പടിഞ്ഞാറങ്ങാടി",
+      "map": "https://maps.app.goo.gl/eH1mTT94vgXBrgSh8",
+      "phones": [
+        "9292024921"
+      ],
+      "dietitians": "Dt. Anjana, Dt. Shallet, Dt. Prathyusha",
+      "doctors": [
+        {
+          "name": "Dr. Ajay Biju",
+          "qual": "MBBS, CPCDM",
+          "time": "Mon–Sat: 10:00 am – 2:00 pm, 3:00 pm – 7:00 pm"
+        },
+        {
+          "name": "Dr. Krishnendu U.K",
+          "qual": "MBBS, CPCDM",
+          "time": "Mon, Wed, Fri: 9:00 am – 1:00 pm, 3:00 pm – 7:00 pm · Tue, Thu, Sat: 9:00 am – 1:00 pm"
+        },
+        {
+          "name": "Dr. Rakesh K R (CMO)",
+          "qual": "MBBS, MD",
+          "time": "Mon–Fri: 4:00 pm – 6:00 pm"
+        }
+      ],
+      "facilities_en": "Central lab · wound dressing (only clinic with dressing)",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "Dr. Rakesh's time is from Jithin (Nov 2026); the clinic sheet doesn't list him — confirm.",
+      "reach_check": false
+    },
+    {
+      "id": "edappal",
+      "name_en": "Edappal",
+      "name_ml": "എടപ്പാൾ",
+      "district": "Malappuram",
+      "address_en": "Preventify Hospital, opposite the new HP petrol pump, Pattambi Road, Edappal",
+      "address_ml": "പ്രിവെന്റിഫൈ ഹോസ്പിറ്റൽ, ന്യൂ എച്ച്.പി. പെട്രോൾ പമ്പിന് എതിർവശം, പട്ടാമ്പി റോഡ്, എടപ്പാൾ",
+      "map": "https://maps.app.goo.gl/2wHNUBeex77bNh7PA",
+      "phones": [
+        "9292014798"
+      ],
+      "dietitians": "Dt. Shehala",
+      "doctors": [
+        {
+          "name": "Dr. Mimitha A.M",
+          "qual": "MBBS, MD",
+          "time": "Mon–Sat: 9:00 am – 1:00 pm, 3:00 pm – 7:00 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "In DM Pro this clinic is called Vattamkulam.",
+      "host_en": "",
+      "reach_check": false
+    },
+    {
+      "id": "chemmad",
+      "name_en": "Chemmad",
+      "name_ml": "ചെമ്മാട്",
+      "district": "Malappuram",
+      "address_en": "Al Rayhan Eye Hospital, near Taluk Hospital, Bypass Road, Chemmad, Tirurangadi",
+      "address_ml": "അൽ റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, താലൂക്ക് ആശുപത്രിക്ക് സമീപം, ബൈപാസ് റോഡ്, ചെമ്മാട്, തിരൂരങ്ങാടി",
+      "map": "https://maps.app.goo.gl/nvjMSK5U3C3H7VpJ7",
+      "phones": [
+        "9037017516",
+        "9074742123"
+      ],
+      "dietitians": "Dt. Fathima Dilsha",
+      "doctors": [
+        {
+          "name": "Dr. Sameena M N",
+          "qual": "MBBS, DNB, CPCDM",
+          "time": "Mon–Thu: 10:30 am – 12:00 pm, 2:30 pm – 4:30 pm · Fri: 2:30 pm – 4:30 pm · Sat: 10:00 am – 1:00 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "",
+      "host_en": "",
+      "reach_check": false
+    },
+    {
+      "id": "areekode",
+      "name_en": "Areekode",
+      "name_ml": "അരീക്കോട്",
+      "district": "Malappuram",
+      "address_en": "Al Rayhan Eye Hospital, Mukkam Road, Thazhathangadi, opposite the petrol pump, Areekode",
+      "address_ml": "അൽ റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, മുക്കം റോഡ്, താഴത്തങ്ങാടി, പെട്രോൾ പമ്പിന് എതിർവശം, അരീക്കോട്",
+      "map": "https://maps.app.goo.gl/7gqjpaSEjYtRyUoW9",
+      "phones": [
+        "8921006679"
+      ],
+      "dietitians": "Dt. Shahida",
+      "doctors": [
+        {
+          "name": "Dr. Ameena",
+          "qual": "MBBS, DNB, DFID",
+          "time": "Mon–Sat: 10:00 am – 3:00 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "",
+      "host_en": "",
+      "reach_check": false
+    },
+    {
+      "id": "kondotty",
+      "name_en": "Kondotty",
+      "name_ml": "കൊണ്ടോട്ടി",
+      "district": "Malappuram",
+      "address_en": "Al Rayhan Eye Hospital, near Relief Hospital, Kondotty",
+      "address_ml": "അൽ റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, റിലീഫ് ഹോസ്പിറ്റലിന് സമീപം, കൊണ്ടോട്ടി",
+      "map": "https://maps.app.goo.gl/uWGz5YpoVFoQKjW98",
+      "phones": [
+        "9292566910",
+        "9061124974"
+      ],
+      "dietitians": "Dt. Henna, Dt. Gopika",
+      "doctors": [
+        {
+          "name": "Dr. Ajmal",
+          "qual": "",
+          "time": "Mon–Sat: 9:30 am – 11:00 am"
+        },
+        {
+          "name": "Dr. Mufeeda",
+          "qual": "",
+          "time": "Mon–Sat: 11:30 am – 6:00 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "",
+      "host_en": "",
+      "reach_check": false
+    },
+    {
+      "id": "punnayurkulam",
+      "name_en": "Punnayurkulam",
+      "name_ml": "പുന്നയൂർക്കുളം",
+      "district": "Thrissur",
+      "address_en": "SugarCARE Clinics, Family Lab, opposite Santhi Hospital, Punnayurkulam",
+      "address_ml": "SugarCARE Clinics, ഫാമിലി ലാബ്, ശാന്തി ഹോസ്പിറ്റലിന് എതിർവശം, പുന്നയൂർക്കുളം",
+      "map": "https://maps.app.goo.gl/V4ReWoP811z6DUna9",
+      "phones": [
+        "8848465677"
+      ],
+      "dietitians": "Dt. Neethu",
+      "doctors": [
+        {
+          "name": "Dr. Krishnendu U.K",
+          "qual": "MBBS, CPCDM",
+          "time": "Tue, Thu, Sat: 3:00 pm – 7:00 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "Doctor comes only 3 days a week.",
+      "host_en": "",
+      "reach_check": false
+    },
+    {
+      "id": "tirur",
+      "name_en": "Tirur",
+      "name_ml": "തിരൂർ",
+      "district": "Malappuram",
+      "address_en": "Rayhan Eye Hospital, Fire Force Road, near Tirur railway station and fire station, Tirur",
+      "address_ml": "റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, തിരൂർ റെയിൽവേ, ഫയർ സ്റ്റേഷനുകൾക്ക് സമീപം, ഫയർ ഫോഴ്സ് റോഡ്, തിരൂർ",
+      "map": "https://maps.app.goo.gl/AwJkrdWJRFsjrhpi6",
+      "phones": [
+        "7034320712"
+      ],
+      "dietitians": "Dt. Maryam Husna",
+      "doctors": [
+        {
+          "name": "Dr. Fiyas Jasim",
+          "qual": "MBBS, DNB, FM C-DIAB (RSSDI)",
+          "time": "Mon–Sat: 2:30 pm – 4:30 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "From Tirur railway station: the clinic is close by, on Fire Force Road near the fire station. Walk or take a short auto ride and ask for Rayhan Eye Hospital.",
+      "reach_ml": "തിരൂർ റെയിൽവേ സ്റ്റേഷനിൽ നിന്ന്: ക്ലിനിക്ക് അടുത്താണ് — ഫയർ സ്റ്റേഷന് സമീപം, ഫയർ ഫോഴ്സ് റോഡിൽ. നടന്നോ ഓട്ടോയിലോ വന്ന് റൈഹാൻ ഐ ഹോസ്പിറ്റൽ എന്ന് ചോദിക്കുക.",
+      "reach_check": true,
+      "note": "",
+      "host_en": ""
+    },
+    {
+      "id": "kozhikode",
+      "name_en": "Kozhikode (Calicut)",
+      "name_ml": "കോഴിക്കോട്",
+      "district": "Kozhikode",
+      "address_en": "SugarCARE Clinics, Rajeev Nagar, K.P. Chandran Road, opposite Malabar Hills Villa, Thiruthiyad, Kozhikode",
+      "address_ml": "SugarCARE Clinics, രാജീവ് നഗർ, കെ.പി. ചന്ദ്രൻ റോഡ്, മലബാർ ഹിൽസ് വില്ലയ്ക്ക് എതിർവശം, തിരുത്തിയാട്, കോഴിക്കോട്",
+      "map": "https://maps.app.goo.gl/XnWJ51NZM27PPqwW7",
+      "phones": [
+        "8089430267"
+      ],
+      "dietitians": "Dt. Mithilaj",
+      "doctors": [
+        {
+          "name": "Dr. Liminu P",
+          "qual": "",
+          "time": "Mon–Sat: 9:00 am – 3:00 pm"
+        },
+        {
+          "name": "Dr. Neelima P",
+          "qual": "",
+          "time": "Mon–Sat: 3:00 pm – 6:00 pm"
+        }
+      ],
+      "facilities_en": "",
+      "reach_en": "From Kozhikode railway station: take an auto (about 3 km, 10–15 minutes). Tell the driver: 'Thiruthiyad, K.P. Chandran Road, Rajeev Nagar — opposite Malabar Hills Villa'. K.P. Chandran Road runs between Arayidathupalam and Thiruthiyad. You can also send the map link to the patient on WhatsApp.",
+      "reach_ml": "കോഴിക്കോട് റെയിൽവേ സ്റ്റേഷനിൽ നിന്ന്: ഓട്ടോയിൽ വരാം (ഏകദേശം 3 കി.മീ, 10–15 മിനിറ്റ്). ഡ്രൈവറോട് പറയുക: 'തിരുത്തിയാട്, കെ.പി. ചന്ദ്രൻ റോഡ്, രാജീവ് നഗർ — മലബാർ ഹിൽസ് വില്ലയ്ക്ക് എതിർവശം'. അരയിടത്തുപാലം – തിരുത്തിയാട് റോഡാണ് കെ.പി. ചന്ദ്രൻ റോഡ്. മാപ്പ് ലിങ്ക് രോഗിക്ക് വാട്സാപ്പിൽ അയച്ചുകൊടുക്കാം.",
+      "reach_check": true,
+      "note": "The older FAQ said 'Thiruvannur'; the clinic sheet (8 Dec) says Thiruthiyad. Kozhikode staff to confirm.",
+      "host_en": ""
+    },
+    {
+      "id": "online",
+      "name_en": "Online consultation",
+      "name_ml": "ഓൺലൈൻ കൺസൾട്ടേഷൻ",
+      "district": "Anywhere in Kerala",
+      "address_en": "Video consultation from anywhere. Book by phone or WhatsApp.",
+      "address_ml": "എവിടെനിന്നും വീഡിയോ കൺസൾട്ടേഷൻ. ഫോണിലോ വാട്സാപ്പിലോ ബുക്ക് ചെയ്യാം.",
+      "map": "",
+      "phones": [
+        "7994884799"
+      ],
+      "dietitians": "",
+      "doctors": [
+        {
+          "name": "Dr. Rakesh K R (CMO)",
+          "qual": "MBBS, MD",
+          "time": "Online, by appointment"
+        }
+      ],
+      "facilities_en": "Fee ₹300 (same as clinic)",
+      "reach_en": "",
+      "reach_ml": "",
+      "note": "",
+      "host_en": "",
+      "reach_check": false
+    }
+  ]
+}

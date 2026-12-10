@@ -1,0 +1,1343 @@
+{
+  "_how_to_edit": "One block per test. To set a clinic's price, add or edit a line in 'prices', e.g. \"kondotty\": {\"price\": 400, \"where\": \"In-house\", \"time\": \"1 day\"}. Clinic ids are in clinics.json. fasting: \"yes\", \"after_food\", \"no\" or \"\" (not set). default_price = DM Pro default, shown only when a clinic has no price, marked 'not confirmed'. Use null for no price.",
+  "updated": "2026-12-10",
+  "sources": {
+    "padinjarangadi": "Lab software export (Mass-test-list_3.xlsx) — 35 common tests copied here; the full list has 202 tests.",
+    "chemmad": "In-house printed list + outside-lab board — Jithin confirmed current, 13 Nov 2026.",
+    "areekode": "In-house board — Jithin confirmed current, 13 Nov 2026.",
+    "default": "DM Pro test catalog default prices (Oct 2026) — not a clinic price."
+  },
+  "fasting_rules": {
+    "yes_en": "Fasting: nothing to eat for 8–10 hours (after dinner the night before). Water is fine. Sugar tablets or insulin only after giving the sample.",
+    "yes_ml": "വെറും വയറ്റിൽ: തലേന്ന് രാത്രി ഭക്ഷണത്തിന് ശേഷം 8–10 മണിക്കൂർ ഒന്നും കഴിക്കരുത്. വെള്ളം കുടിക്കാം. ഷുഗറിന്റെ ഗുളികയോ ഇൻസുലിനോ സാമ്പിൾ കൊടുത്ത ശേഷം മാത്രം.",
+    "after_food_en": "Give the sample exactly 2 hours after food.",
+    "after_food_ml": "ഭക്ഷണം കഴിച്ച് കൃത്യം 2 മണിക്കൂർ കഴിഞ്ഞ് സാമ്പിൾ കൊടുക്കണം.",
+    "no_en": "No fasting needed.",
+    "no_ml": "വെറും വയറ്റിൽ വരേണ്ടതില്ല.",
+    "unset_en": "Fasting rule not set yet — ask the lab.",
+    "unset_ml": "ഫാസ്റ്റിംഗ് നിയമം ചേർത്തിട്ടില്ല — ലാബിൽ ചോദിക്കുക."
+  },
+  "tests": [
+    {
+      "id": "fbs",
+      "name": "Fasting blood sugar (FBS)",
+      "ml": "വെറും വയറ്റിൽ ഷുഗർ",
+      "group": "Sugar",
+      "aka": "fbs fasting sugar verum vayattil",
+      "fasting": "yes",
+      "default_price": 80,
+      "prices": {
+        "padinjarangadi": {
+          "price": 20,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 30,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 40,
+          "where": "In-house",
+          "time": "30 min",
+          "note": "Board says only 'Blood sugar ₹40' (fasting / after food / random)."
+        }
+      }
+    },
+    {
+      "id": "ppbs",
+      "name": "Post-meal blood sugar (PPBS)",
+      "ml": "ഭക്ഷണശേഷം ഷുഗർ",
+      "group": "Sugar",
+      "aka": "ppbs post lunch after food bhakshanam",
+      "fasting": "after_food",
+      "default_price": 80,
+      "prices": {
+        "padinjarangadi": {
+          "price": 20,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 30,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 40,
+          "where": "In-house",
+          "time": "30 min",
+          "note": "Board says only 'Blood sugar ₹40' (fasting / after food / random)."
+        }
+      }
+    },
+    {
+      "id": "rbs",
+      "name": "Random blood sugar (RBS)",
+      "ml": "റാൻഡം ഷുഗർ",
+      "group": "Sugar",
+      "aka": "rbs random sugar",
+      "fasting": "",
+      "default_price": 80,
+      "prices": {
+        "padinjarangadi": {
+          "price": 20,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 30,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 40,
+          "where": "In-house",
+          "time": "30 min",
+          "note": "Board says only 'Blood sugar ₹40' (fasting / after food / random)."
+        }
+      }
+    },
+    {
+      "id": "grbs",
+      "name": "GRBS (finger-prick sugar)",
+      "ml": "വിരലിൽ കുത്തി ഷുഗർ",
+      "group": "Sugar",
+      "aka": "grbs finger prick glucometer",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 50,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "hba1c",
+      "name": "HbA1c (3-month sugar)",
+      "ml": "3 മാസത്തെ ഷുഗർ",
+      "group": "Sugar",
+      "aka": "hba1c a1c 3 month sugar moonnu maasam glycated",
+      "fasting": "no",
+      "default_price": 450,
+      "prices": {
+        "padinjarangadi": {
+          "price": 360,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 400,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 500,
+          "where": "In-house",
+          "time": "45 min"
+        }
+      }
+    },
+    {
+      "id": "ogtt",
+      "name": "OGTT (glucose tolerance test)",
+      "ml": "ഗ്ലൂക്കോസ് കുടിച്ച ശേഷമുള്ള ടെസ്റ്റ്",
+      "group": "Sugar",
+      "aka": "ogtt glucose tolerance gtt pregnancy",
+      "fasting": "yes",
+      "default_price": null,
+      "prices": {}
+    },
+    {
+      "id": "insulin",
+      "name": "Fasting insulin",
+      "ml": "ഫാസ്റ്റിംഗ് ഇൻസുലിൻ",
+      "group": "Sugar",
+      "aka": "insulin fasting insulin",
+      "fasting": "yes",
+      "default_price": 600,
+      "prices": {
+        "padinjarangadi": {
+          "price": 1000,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "cpeptide",
+      "name": "C-peptide",
+      "ml": "സി-പെപ്റ്റൈഡ്",
+      "group": "Sugar",
+      "aka": "c peptide cpeptide",
+      "fasting": "yes",
+      "default_price": 900,
+      "prices": {
+        "padinjarangadi": {
+          "price": 1100,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "homair",
+      "name": "HOMA-IR",
+      "ml": "ഹോമ-ഐആർ",
+      "group": "Sugar",
+      "aka": "homa ir insulin resistance",
+      "fasting": "yes",
+      "default_price": null,
+      "prices": {}
+    },
+    {
+      "id": "gad",
+      "name": "GAD antibodies",
+      "ml": "ജിഎഡി ആന്റിബോഡി",
+      "group": "Sugar",
+      "aka": "gad antibody type 1",
+      "fasting": "",
+      "default_price": 2500,
+      "prices": {}
+    },
+    {
+      "id": "lipid",
+      "name": "Lipid profile",
+      "ml": "കൊളസ്ട്രോൾ ടെസ്റ്റ് (ലിപിഡ്)",
+      "group": "Cholesterol",
+      "aka": "lipid profile cholesterol test kolastrol",
+      "fasting": "yes",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 250,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 350,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 450,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "tchol",
+      "name": "Total cholesterol",
+      "ml": "കൊളസ്ട്രോൾ",
+      "group": "Cholesterol",
+      "aka": "total cholesterol",
+      "fasting": "",
+      "default_price": 150,
+      "prices": {
+        "padinjarangadi": {
+          "price": 60,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 70,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 100,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "tg",
+      "name": "Triglycerides",
+      "ml": "ട്രൈഗ്ലിസറൈഡ്",
+      "group": "Cholesterol",
+      "aka": "tg triglycerides",
+      "fasting": "",
+      "default_price": 200,
+      "prices": {
+        "padinjarangadi": {
+          "price": 100,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 150,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "ldl",
+      "name": "LDL cholesterol",
+      "ml": "എൽഡിഎൽ",
+      "group": "Cholesterol",
+      "aka": "ldl bad cholesterol",
+      "fasting": "",
+      "default_price": 200,
+      "prices": {}
+    },
+    {
+      "id": "hdl",
+      "name": "HDL cholesterol",
+      "ml": "എച്ച്ഡിഎൽ",
+      "group": "Cholesterol",
+      "aka": "hdl good cholesterol",
+      "fasting": "",
+      "default_price": 200,
+      "prices": {}
+    },
+    {
+      "id": "rft",
+      "name": "Kidney function test (RFT / KFT)",
+      "ml": "കിഡ്നി ടെസ്റ്റ്",
+      "group": "Kidney",
+      "aka": "rft kft renal function kidney test vrikka",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 250,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 280,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 360,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "creat",
+      "name": "Serum creatinine",
+      "ml": "ക്രിയാറ്റിനിൻ",
+      "group": "Kidney",
+      "aka": "creatinine kidney",
+      "fasting": "",
+      "default_price": 120,
+      "prices": {
+        "padinjarangadi": {
+          "price": 80,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 90,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 120,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "urea",
+      "name": "Blood urea",
+      "ml": "യൂറിയ",
+      "group": "Kidney",
+      "aka": "urea blood urea",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "padinjarangadi": {
+          "price": 80,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 90,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 120,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "uric",
+      "name": "Uric acid",
+      "ml": "യൂറിക് ആസിഡ്",
+      "group": "Kidney",
+      "aka": "uric acid gout",
+      "fasting": "",
+      "default_price": 150,
+      "prices": {
+        "padinjarangadi": {
+          "price": 90,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 100,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 120,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "ml": "സോഡിയം",
+      "group": "Kidney",
+      "aka": "sodium na electrolytes",
+      "fasting": "",
+      "default_price": 120,
+      "prices": {
+        "padinjarangadi": {
+          "price": 120,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 120,
+          "where": "In-house",
+          "note": "Outside-lab board says ₹150. Ask Chemmad which price to quote."
+        }
+      }
+    },
+    {
+      "id": "potassium",
+      "name": "Potassium",
+      "ml": "പൊട്ടാസ്യം",
+      "group": "Kidney",
+      "aka": "potassium k electrolytes",
+      "fasting": "",
+      "default_price": 120,
+      "prices": {
+        "padinjarangadi": {
+          "price": 120,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 120,
+          "where": "In-house",
+          "note": "Outside-lab board says ₹150. Ask Chemmad which price to quote."
+        }
+      }
+    },
+    {
+      "id": "calcium",
+      "name": "Serum calcium",
+      "ml": "കാൽസ്യം",
+      "group": "Kidney",
+      "aka": "calcium",
+      "fasting": "",
+      "default_price": 150,
+      "prices": {
+        "chemmad": {
+          "price": 150,
+          "where": "Outside lab",
+          "time": "1 day"
+        }
+      }
+    },
+    {
+      "id": "acr",
+      "name": "Urine ACR (albumin-creatinine ratio)",
+      "ml": "മൂത്രത്തിലെ ആൽബുമിൻ (ACR)",
+      "group": "Kidney",
+      "aka": "acr urine albumin creatinine ratio kidney urine test microalbumin",
+      "fasting": "",
+      "default_price": 500,
+      "prices": {
+        "padinjarangadi": {
+          "price": 450,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 450,
+          "where": "In-house",
+          "note": "List says 'sample' — may be collected here and sent out."
+        }
+      }
+    },
+    {
+      "id": "microalb",
+      "name": "Urine microalbumin",
+      "ml": "യൂറിൻ മൈക്രോആൽബുമിൻ",
+      "group": "Kidney",
+      "aka": "microalbumin urine",
+      "fasting": "",
+      "default_price": 400,
+      "prices": {
+        "padinjarangadi": {
+          "price": 300,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "lft",
+      "name": "Liver function test (LFT)",
+      "ml": "ലിവർ ടെസ്റ്റ്",
+      "group": "Liver",
+      "aka": "lft liver function karal",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 350,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 400,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 500,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "sgot",
+      "name": "SGOT (AST)",
+      "ml": "എസ്ജിഒടി",
+      "group": "Liver",
+      "aka": "sgot ast liver",
+      "fasting": "",
+      "default_price": 120,
+      "prices": {
+        "padinjarangadi": {
+          "price": 80,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 120,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 120,
+          "where": "In-house",
+          "time": "45 min"
+        }
+      }
+    },
+    {
+      "id": "sgpt",
+      "name": "SGPT (ALT)",
+      "ml": "എസ്ജിപിടി",
+      "group": "Liver",
+      "aka": "sgpt alt liver",
+      "fasting": "",
+      "default_price": 120,
+      "prices": {
+        "padinjarangadi": {
+          "price": 80,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 120,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 120,
+          "where": "In-house",
+          "time": "45 min"
+        }
+      }
+    },
+    {
+      "id": "bili",
+      "name": "Serum bilirubin (total & direct)",
+      "ml": "ബിലിറൂബിൻ",
+      "group": "Liver",
+      "aka": "bilirubin jaundice manjappitham",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "areekode": {
+          "price": 150,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "albumin",
+      "name": "Serum albumin",
+      "ml": "ആൽബുമിൻ",
+      "group": "Liver",
+      "aka": "albumin protein",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "areekode": {
+          "price": 120,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "ggt",
+      "name": "GGT",
+      "ml": "ജിജിടി",
+      "group": "Liver",
+      "aka": "ggt",
+      "fasting": "",
+      "default_price": 200,
+      "prices": {}
+    },
+    {
+      "id": "tsh",
+      "name": "TSH (thyroid)",
+      "ml": "തൈറോയ്ഡ് (TSH)",
+      "group": "Thyroid",
+      "aka": "tsh thyroid",
+      "fasting": "",
+      "default_price": 250,
+      "prices": {
+        "padinjarangadi": {
+          "price": 170,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 200,
+          "where": "In-house",
+          "note": "Outside-lab board says ₹180. Ask Chemmad which price to quote."
+        }
+      }
+    },
+    {
+      "id": "tft",
+      "name": "Thyroid function test (T3, T4, TSH)",
+      "ml": "തൈറോയ്ഡ് ഫുൾ ടെസ്റ്റ്",
+      "group": "Thyroid",
+      "aka": "tft t3 t4 tsh thyroid profile",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 280,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 350,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "ft4",
+      "name": "Free T4",
+      "ml": "ഫ്രീ T4",
+      "group": "Thyroid",
+      "aka": "free t4 ft4",
+      "fasting": "",
+      "default_price": 300,
+      "prices": {}
+    },
+    {
+      "id": "cbc",
+      "name": "CBC (complete blood count)",
+      "ml": "ബ്ലഡ് കൗണ്ട്",
+      "group": "Blood",
+      "aka": "cbc complete blood count blood routine",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 200,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 200,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "cbcesr",
+      "name": "CBC + ESR",
+      "ml": "CBC + ESR",
+      "group": "Blood",
+      "aka": "cbc esr",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 230,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 250,
+          "where": "In-house",
+          "time": "1.5 hr"
+        }
+      }
+    },
+    {
+      "id": "bloodroutine",
+      "name": "Blood routine",
+      "ml": "ബ്ലഡ് റൂട്ടീൻ",
+      "group": "Blood",
+      "aka": "blood routine",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 250,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "hb",
+      "name": "Haemoglobin (Hb)",
+      "ml": "ഹീമോഗ്ലോബിൻ",
+      "group": "Blood",
+      "aka": "hb haemoglobin hemoglobin anaemia raktham",
+      "fasting": "",
+      "default_price": 80,
+      "prices": {
+        "padinjarangadi": {
+          "price": 50,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 50,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 70,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "esr",
+      "name": "ESR",
+      "ml": "ഇഎസ്ആർ",
+      "group": "Blood",
+      "aka": "esr",
+      "fasting": "",
+      "default_price": 80,
+      "prices": {
+        "chemmad": {
+          "price": 50,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "platelet",
+      "name": "Platelet count",
+      "ml": "പ്ലേറ്റ്ലെറ്റ്",
+      "group": "Blood",
+      "aka": "platelet count dengue",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "areekode": {
+          "price": 150,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "rbccount",
+      "name": "RBC count",
+      "ml": "ആർബിസി കൗണ്ട്",
+      "group": "Blood",
+      "aka": "rbc count",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "areekode": {
+          "price": 150,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "aec",
+      "name": "Absolute eosinophil count (AEC)",
+      "ml": "എഒസിനോഫിൽ കൗണ്ട്",
+      "group": "Blood",
+      "aka": "aec eosinophil",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 150,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "btct",
+      "name": "Bleeding & clotting time",
+      "ml": "ബിടി സിടി",
+      "group": "Blood",
+      "aka": "bt ct bleeding clotting time",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 70,
+          "where": "In-house",
+          "time": "10 min"
+        }
+      }
+    },
+    {
+      "id": "bgroup",
+      "name": "Blood group & Rh",
+      "ml": "ബ്ലഡ് ഗ്രൂപ്പ്",
+      "group": "Blood",
+      "aka": "blood group rh",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "areekode": {
+          "price": 50,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "smear",
+      "name": "Peripheral smear",
+      "ml": "പെരിഫെറൽ സ്മിയർ",
+      "group": "Blood",
+      "aka": "peripheral smear",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 350,
+          "where": "Outside lab",
+          "time": "3 days"
+        }
+      }
+    },
+    {
+      "id": "urineroutine",
+      "name": "Urine routine",
+      "ml": "മൂത്ര പരിശോധന",
+      "group": "Urine",
+      "aka": "urine routine urine re moothram",
+      "fasting": "",
+      "default_price": 100,
+      "prices": {
+        "padinjarangadi": {
+          "price": 50,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 50,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 100,
+          "where": "In-house",
+          "time": "45 min"
+        }
+      }
+    },
+    {
+      "id": "urinesugar",
+      "name": "Urine sugar",
+      "ml": "മൂത്രത്തിലെ ഷുഗർ",
+      "group": "Urine",
+      "aka": "urine sugar",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 10,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 20,
+          "where": "In-house"
+        },
+        "areekode": {
+          "price": 20,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "urinealb",
+      "name": "Urine albumin (strip test)",
+      "ml": "മൂത്രത്തിലെ ആൽബുമിൻ (സ്ട്രിപ്പ്)",
+      "group": "Urine",
+      "aka": "urine albumin strip",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 30,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "ketone",
+      "name": "Urine ketone bodies",
+      "ml": "കീറ്റോൺ",
+      "group": "Urine",
+      "aka": "ketone ketone bodies urine",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 70,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "crp",
+      "name": "CRP",
+      "ml": "സിആർപി",
+      "group": "Heart & infection",
+      "aka": "crp c reactive protein infection",
+      "fasting": "",
+      "default_price": 500,
+      "prices": {
+        "padinjarangadi": {
+          "price": 200,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 350,
+          "where": "Outside lab",
+          "time": "1 day"
+        },
+        "areekode": {
+          "price": 350,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "homocys",
+      "name": "Homocysteine",
+      "ml": "ഹോമോസിസ്റ്റീൻ",
+      "group": "Heart & infection",
+      "aka": "homocysteine",
+      "fasting": "",
+      "default_price": 800,
+      "prices": {
+        "chemmad": {
+          "price": 1000,
+          "where": "Outside lab",
+          "time": "1 day"
+        }
+      }
+    },
+    {
+      "id": "ecg",
+      "name": "ECG",
+      "ml": "ഇസിജി",
+      "group": "Heart & infection",
+      "aka": "ecg heart test",
+      "fasting": "",
+      "default_price": 200,
+      "prices": {
+        "padinjarangadi": {
+          "price": 150,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "vitd",
+      "name": "Vitamin D",
+      "ml": "വിറ്റാമിൻ ഡി",
+      "group": "Vitamins",
+      "aka": "vitamin d d3 25 oh",
+      "fasting": "",
+      "default_price": 800,
+      "prices": {
+        "padinjarangadi": {
+          "price": 700,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 750,
+          "where": "In-house",
+          "note": "List has Vitamin D and D3 at the same price."
+        }
+      }
+    },
+    {
+      "id": "b12",
+      "name": "Vitamin B12",
+      "ml": "വിറ്റാമിൻ B12",
+      "group": "Vitamins",
+      "aka": "b12 vitamin b12",
+      "fasting": "",
+      "default_price": 600,
+      "prices": {
+        "padinjarangadi": {
+          "price": 800,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "ferritin",
+      "name": "Ferritin",
+      "ml": "ഫെറിറ്റിൻ",
+      "group": "Vitamins",
+      "aka": "ferritin iron store",
+      "fasting": "",
+      "default_price": 500,
+      "prices": {
+        "padinjarangadi": {
+          "price": 520,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 450,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "iron",
+      "name": "Serum iron",
+      "ml": "അയൺ",
+      "group": "Vitamins",
+      "aka": "iron serum iron",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 400,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "testo",
+      "name": "Testosterone",
+      "ml": "ടെസ്റ്റോസ്റ്റിറോൺ",
+      "group": "Hormones",
+      "aka": "testosterone hormone",
+      "fasting": "",
+      "default_price": 600,
+      "prices": {
+        "padinjarangadi": {
+          "price": 750,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 600,
+          "where": "In-house"
+        }
+      }
+    },
+    {
+      "id": "ige",
+      "name": "IgE",
+      "ml": "ഐജിഇ",
+      "group": "Allergy & serology",
+      "aka": "ige allergy",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "padinjarangadi": {
+          "price": 450,
+          "where": "In-house"
+        },
+        "chemmad": {
+          "price": 500,
+          "where": "In-house",
+          "note": "Outside-lab board says ₹550. Ask Chemmad which price to quote."
+        }
+      }
+    },
+    {
+      "id": "igg",
+      "name": "IgG",
+      "ml": "ഐജിജി",
+      "group": "Allergy & serology",
+      "aka": "igg",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 450,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "igm",
+      "name": "IgM",
+      "ml": "ഐജിഎം",
+      "group": "Allergy & serology",
+      "aka": "igm",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 450,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "hiv",
+      "name": "HIV",
+      "ml": "എച്ച്ഐവി",
+      "group": "Allergy & serology",
+      "aka": "hiv",
+      "fasting": "",
+      "default_price": 400,
+      "prices": {
+        "areekode": {
+          "price": 300,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "hcv",
+      "name": "Anti-HCV",
+      "ml": "എച്ച്സിവി",
+      "group": "Allergy & serology",
+      "aka": "hcv hepatitis c",
+      "fasting": "",
+      "default_price": 500,
+      "prices": {
+        "areekode": {
+          "price": 500,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "hbsag",
+      "name": "HBsAg",
+      "ml": "എച്ച്ബിഎസ്എജി",
+      "group": "Allergy & serology",
+      "aka": "hbsag hepatitis b",
+      "fasting": "",
+      "default_price": 350,
+      "prices": {
+        "areekode": {
+          "price": 200,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "vdrl",
+      "name": "VDRL",
+      "ml": "വിഡിആർഎൽ",
+      "group": "Allergy & serology",
+      "aka": "vdrl",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 150,
+          "where": "In-house",
+          "time": "30 min"
+        }
+      }
+    },
+    {
+      "id": "aso",
+      "name": "ASO",
+      "ml": "എഎസ്ഒ",
+      "group": "Allergy & serology",
+      "aka": "aso",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 350,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "ra",
+      "name": "RA factor",
+      "ml": "ആർഎ ഫാക്ടർ",
+      "group": "Allergy & serology",
+      "aka": "ra factor rheumatoid joint pain",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 300,
+          "where": "In-house",
+          "time": "1 hr"
+        }
+      }
+    },
+    {
+      "id": "ana",
+      "name": "ANA screening",
+      "ml": "എഎൻഎ",
+      "group": "Allergy & serology",
+      "aka": "ana",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 360,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "anca",
+      "name": "ANCA (P) & ANCA (C)",
+      "ml": "എഎൻസിഎ",
+      "group": "Allergy & serology",
+      "aka": "anca",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 1650,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "ancac",
+      "name": "ANCA (C)",
+      "ml": "എഎൻസിഎ (സി)",
+      "group": "Allergy & serology",
+      "aka": "anca c",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 900,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "ace",
+      "name": "ACE",
+      "ml": "എസിഇ",
+      "group": "Allergy & serology",
+      "aka": "ace",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 650,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "toxo",
+      "name": "Toxoplasma IgG & IgM",
+      "ml": "ടോക്സോപ്ലാസ്മ",
+      "group": "Allergy & serology",
+      "aka": "toxoplasma",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 950,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "torch",
+      "name": "TORCH",
+      "ml": "ടോർച്ച്",
+      "group": "Allergy & serology",
+      "aka": "torch pregnancy",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 3000,
+          "where": "Outside lab",
+          "time": "2 days"
+        }
+      }
+    },
+    {
+      "id": "mantoux",
+      "name": "Mantoux",
+      "ml": "മാന്റു",
+      "group": "Allergy & serology",
+      "aka": "mantoux tb",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "areekode": {
+          "price": 100,
+          "where": "In-house",
+          "time": "48 hr"
+        }
+      }
+    },
+    {
+      "id": "biopsy",
+      "name": "Biopsy",
+      "ml": "ബയോപ്സി",
+      "group": "Other",
+      "aka": "biopsy",
+      "fasting": "",
+      "default_price": null,
+      "prices": {
+        "chemmad": {
+          "price": 700,
+          "where": "Outside lab",
+          "time": "5 days",
+          "note": "Board also lists 'Biopsy 2' at ₹1,150."
+        }
+      }
+    },
+    {
+      "id": "fundus",
+      "name": "Fundoscopy (eye check)",
+      "ml": "കണ്ണ് (റെറ്റിന) പരിശോധന",
+      "group": "Other",
+      "aka": "fundoscopy fundus eye retina kannu",
+      "fasting": "",
+      "default_price": 300,
+      "prices": {}
+    },
+    {
+      "id": "ncs",
+      "name": "Nerve conduction study",
+      "ml": "നാഡി പരിശോധന (NCS)",
+      "group": "Other",
+      "aka": "ncs nerve conduction",
+      "fasting": "",
+      "default_price": 2500,
+      "prices": {}
+    }
+  ]
+}

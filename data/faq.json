@@ -1,0 +1,590 @@
+{
+  "_how_to_edit": "Edit the text inside the quotes only. Keep every comma and bracket. New line inside an answer = \\n. A line starting with '- ' shows as a bullet. status: green = read out as written, amber = general info, needs sign-off, red = health question, don't advise. depts = which left-menu sections show this question (ids from 'departments').",
+  "updated": "2026-12-10",
+  "departments": [
+    {
+      "id": "clinics",
+      "type": "clinics",
+      "icon": "📍",
+      "en": "Clinics & directions",
+      "ml": "ക്ലിനിക്കുകളും വഴിയും"
+    },
+    {
+      "id": "labprices",
+      "type": "labprices",
+      "icon": "🧪",
+      "en": "Lab test prices",
+      "ml": "ലാബ് ടെസ്റ്റ് നിരക്ക്"
+    },
+    {
+      "id": "fasting",
+      "type": "faq",
+      "icon": "🍽️",
+      "en": "Before a test (fasting)",
+      "ml": "ടെസ്റ്റിന് മുമ്പ് (ഫാസ്റ്റിംഗ്)"
+    },
+    {
+      "id": "about",
+      "type": "faq",
+      "icon": "🏥",
+      "en": "About SugarCARE",
+      "ml": "SugarCARE-നെ കുറിച്ച്"
+    },
+    {
+      "id": "timings",
+      "type": "faq",
+      "icon": "🕘",
+      "en": "Timings & booking",
+      "ml": "സമയവും ബുക്കിംഗും"
+    },
+    {
+      "id": "fees",
+      "type": "faq",
+      "icon": "₹",
+      "en": "Fees, payment & medicines",
+      "ml": "ഫീസ്, പേയ്മെന്റ്, മരുന്ന്"
+    },
+    {
+      "id": "lab",
+      "type": "faq",
+      "icon": "🩸",
+      "en": "Lab tests & reports",
+      "ml": "ലാബ് ടെസ്റ്റും റിപ്പോർട്ടും"
+    },
+    {
+      "id": "visit",
+      "type": "faq",
+      "icon": "🎒",
+      "en": "Before the visit",
+      "ml": "വരുന്നതിന് മുമ്പ്"
+    },
+    {
+      "id": "food",
+      "type": "faq",
+      "icon": "🥗",
+      "en": "Food & diet",
+      "ml": "ഭക്ഷണം"
+    },
+    {
+      "id": "health",
+      "type": "faq",
+      "icon": "⚠️",
+      "en": "Health questions (doctor)",
+      "ml": "ആരോഗ്യ ചോദ്യങ്ങൾ (ഡോക്ടർ)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "depts": [
+        "about"
+      ],
+      "status": "green",
+      "q_ml": "എന്താണ് SugarCARE Clinics? ഇവിടെ എന്തൊക്കെ സേവനങ്ങൾ ലഭിക്കും?",
+      "q_en": "What is SugarCARE Clinics? What services do you offer?",
+      "a_ml": "കേരളത്തിലുടനീളം ആയിരക്കണക്കിന് രോഗികൾ വിശ്വസിക്കുന്ന, പ്രമേഹവും ജീവിതശൈലി രോഗങ്ങളും സമഗ്രമായി കൈകാര്യം ചെയ്യുന്ന ക്രോണിക് കെയർ ക്ലിനിക്കുകളാണ് SugarCARE Clinics.\nഡോക്ടർ കൺസൾട്ടേഷനൊപ്പം, ഡയറ്റീഷ്യന്റെ വ്യക്തിഗത ഡയറ്റ് പ്ലാൻ, ലാബ് പരിശോധനകളുടെ ഏകോപനം, തുടർച്ചയായ ഫോളോ-അപ്പ്, മരുന്നുകളുടെ ഹോം ഡെലിവറി എന്നിവയും ഞങ്ങൾ നൽകുന്നു.\nചികിത്സാ രീതി: ആധുനിക വൈദ്യശാസ്ത്രപരമായ (Modern Medicine), തെളിവ് അടിസ്ഥാനമാക്കിയുള്ള ചികിത്സയാണ് ഇവിടെ നൽകുന്നത്.",
+      "a_en": "SugarCARE Clinics are chronic care clinics trusted by thousands of patients across Kerala, caring for diabetes and lifestyle diseases.\nAlong with the doctor consultation, we offer a personal diet plan from a dietitian, help with lab tests, regular follow-up, and home delivery of medicines.\nTreatment: evidence-based modern medicine.",
+      "keywords": "sugarcare enthaanu, enthokke service und, entha cheyyunnath, clinic details, about, services, allopathy",
+      "note": ""
+    },
+    {
+      "id": "q2",
+      "depts": [
+        "about"
+      ],
+      "status": "green",
+      "q_ml": "SugarCARE Clinics-ന്റെ പ്രധാന ചികിത്സാ രീതി എന്താണ്?",
+      "q_en": "What kind of treatment does SugarCARE Clinics follow?",
+      "a_ml": "ആധുനിക വൈദ്യശാസ്ത്രത്തിലെ (Modern Medicine) തെളിവ് അടിസ്ഥാനമാക്കിയുള്ള (Evidence-based) ചികിത്സാ രീതിയാണ് ഇവിടെ പിന്തുടരുന്നത്.\nരക്തത്തിലെ പഞ്ചസാരയുടെ അളവ് (Blood Sugar & HbA1c) കൃത്യമായി നിയന്ത്രിക്കുന്നതിനൊപ്പം, പ്രമേഹം മൂലം മറ്റ് അവയവങ്ങൾക്ക് ഉണ്ടാകാനിടയുള്ള ബുദ്ധിമുട്ടുകൾ തടയുന്നതിനുള്ള മുൻകരുതലുകളും ഇതിൽ ഉൾപ്പെടുന്നു.",
+      "a_en": "We follow evidence-based modern medicine.\nWe keep blood sugar and HbA1c in control, and take steps to protect other organs from diabetes-related problems.",
+      "keywords": "chikitsa reethi, allopathy aano, ayurveda undo, homeo, modern medicine, treatment type",
+      "note": ""
+    },
+    {
+      "id": "q3",
+      "depts": [
+        "about"
+      ],
+      "status": "green",
+      "q_ml": "ഡോക്ടർമാരുടെ യോഗ്യതയും മുൻപരിചയവും എന്തൊക്കെയാണ്? CPCDM എന്നാൽ എന്ത്?",
+      "q_en": "What are the doctors' qualifications and experience? What is CPCDM?",
+      "a_ml": "ഞങ്ങളുടെ ഡോക്ടർമാർ രജിസ്റ്റർ ചെയ്ത മോഡേൺ മെഡിസിൻ ഡോക്ടർമാരാണ്. ചീഫ് മെഡിക്കൽ ഓഫീസർ ഡോ. രാകേഷ് കെ.ആർ (Co-Founder & CMO)-ന്റെ നേതൃത്വത്തിലാണ് ചികിത്സ.\nCPCDM (Certificate Programme in Clinical Diabetology) എന്നത് പ്രമേഹ ചികിത്സയിൽ ഡോക്ടർമാർക്കുള്ള ഒരു പ്രത്യേക പരിശീലന സർട്ടിഫിക്കറ്റ് കോഴ്സാണ്.\nഡോക്ടർമാർ:\n- ഡോ. രാകേഷ് കെ.ആർ (CMO)\n- ഡോ. അജയ് ബിജു – MBBS, CPCDM\n- ഡോ. കൃഷ്ണേന്ദു – MBBS, CPCDM\n- ഡോ. സമീന – MBBS, DNB, CPCDM\n- ഡോ. അമീന – MBBS, DNB, DFID\n- ഡോ. മിമിത – MBBS, MD\n- ഡോ. ഫിയാസ് ജാസിം – MBBS, DNB, FM C-DIAB (RSSDI)\n- ഡോ. അജ്മൽ, ഡോ. മുഫീദ, ഡോ. ലിമിനു, ഡോ. നീലിമ\nമുൻപരിചയം: മെറ്റബോളിക് ആരോഗ്യ രംഗത്തും പ്രമേഹ ചികിത്സയിലും പ്രവൃത്തി പരിചയമുള്ളവരാണ് ഞങ്ങളുടെ മെഡിക്കൽ ടീം.",
+      "a_en": "Our doctors are registered modern medicine doctors, led by our Chief Medical Officer, Dr. Rakesh K R (Co-Founder & CMO).\nCPCDM (Certificate Programme in Clinical Diabetology) is a special training certificate in diabetes care for doctors.\nDoctors:\n- Dr. Rakesh K R (CMO)\n- Dr. Ajay Biju – MBBS, CPCDM\n- Dr. Krishnendu – MBBS, CPCDM\n- Dr. Sameena – MBBS, DNB, CPCDM\n- Dr. Ameena – MBBS, DNB, DFID\n- Dr. Mimitha – MBBS, MD\n- Dr. Fiyas Jasim – MBBS, DNB, FM C-DIAB (RSSDI)\n- Dr. Ajmal, Dr. Mufeeda, Dr. Liminu, Dr. Neelima\nOur medical team has experience in metabolic health and diabetes care.",
+      "keywords": "doctor qualification, doctor degree, cpcdm enthaanu, experience, dr rakesh, md aano, specialist",
+      "note": ""
+    },
+    {
+      "id": "q4",
+      "depts": [
+        "about"
+      ],
+      "status": "green",
+      "q_ml": "പ്രമേഹ രോഗികൾ ഒരു എൻഡോക്രൈനോളജിസ്റ്റിനെ കാണേണ്ടതുണ്ടോ?",
+      "q_en": "Do people with diabetes need to see an endocrinologist?",
+      "a_ml": "മിക്ക പ്രമേഹ രോഗികളുടെയും ചികിത്സ (ഷുഗർ, രക്തസമ്മർദ്ദം, കൊളസ്ട്രോൾ ഉൾപ്പെടെ) ഞങ്ങളുടെ ക്ലിനിക്കിൽ തന്നെ ചെയ്യാൻ സാധിക്കും.\nപ്രത്യേക ഹോർമോൺ പ്രശ്നങ്ങളോ സങ്കീർണ്ണമായ അവസ്ഥകളോ ഉണ്ടെങ്കിൽ, ഡോക്ടർ ആവശ്യമായ സ്പെഷ്യലിസ്റ്റിലേക്ക് റെഫർ ചെയ്യുന്നതാണ്.",
+      "a_en": "Most people with diabetes can be treated at our clinic, including sugar, blood pressure and cholesterol.\nIf there is a special hormone problem or a complex condition, the doctor will refer you to the right specialist.",
+      "keywords": "endocrinologist, diabetologist, specialist venno, refer cheyyumo, hormone doctor",
+      "note": ""
+    },
+    {
+      "id": "q5",
+      "depts": [
+        "about",
+        "timings"
+      ],
+      "status": "green",
+      "q_ml": "SugarCARE Clinics-ന്റെ സെന്ററുകൾ എവിടെയൊക്കെയാണ്? ഏതെല്ലാം ഡോക്ടർമാർ ഉണ്ട്?",
+      "q_en": "Where are SugarCARE Clinics? Which doctors are there?",
+      "a_ml": "പടിഞ്ഞാറങ്ങാടി: പ്രിവെന്റിഫൈ ക്ലിനിക്, പറക്കുളം റോഡ് (ഡോ. രാകേഷ് കെ.ആർ, ഡോ. അജയ് ബിജു, ഡോ. കൃഷ്ണേന്ദു).\nഎടപ്പാൾ: പ്രിവെന്റിഫൈ ക്ലിനിക്, പുതിയ എച്ച്.പി. പെട്രോൾ പമ്പിന് എതിർവശം, പട്ടാമ്പി റോഡ് (ഡോ. മിമിത).\nചെമ്മാട്: അൽ-റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, താലൂക്ക് ആശുപത്രിക്ക് സമീപം, ബൈപാസ് റോഡ് (ഡോ. സമീന).\nഅരീക്കോട്: അൽ-റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, മുക്കം റോഡ്, താഴത്തങ്ങാടി (ഡോ. അമീന).\nകൊണ്ടോട്ടി: അൽ-റൈഹാൻ ഐ ഹോസ്പിറ്റൽ, റിലീഫ് ഹോസ്പിറ്റലിന് സമീപം (ഡോ. അജ്മൽ, ഡോ. മുഫീദ).\nപുന്നയൂർക്കുളം: ഫാമിലി ലാബ്, ശാന്തി ഹോസ്പിറ്റലിന് എതിർവശം (ഡോ. കൃഷ്ണേന്ദു).\nതിരൂർ: അൽ-റൈഹാൻ ഹോസ്പിറ്റൽ, റെയിൽവേ - ഫയർ സ്റ്റേഷനുകൾക്ക് സമീപം (ഡോ. ഫിയാസ് ജാസിം).\nകോഴിക്കോട്: രാജീവ് നഗർ, കെ.പി. ചന്ദ്രൻ റോഡ്, തിരുത്തിയാട് (ഡോ. ലിമിനു, ഡോ. നീലിമ).\nഓൺലൈൻ കൺസൾട്ടേഷൻ: കേരളത്തിലെ എവിടെനിന്നും ലഭ്യമാണ്. ബുക്ക് ചെയ്യാൻ വിളിക്കുക: +91 79948 84799 · വാട്സാപ്പ്: +91 92920 25379.",
+      "a_en": "Padinjarangadi: Preventify Clinic, Parakkulam Road (Dr. Rakesh K R, Dr. Ajay Biju, Dr. Krishnendu).\nEdappal: Preventify Clinic, opposite the new HP petrol pump, Pattambi Road (Dr. Mimitha).\nChemmad: Al Rayhan Eye Hospital, near Taluk Hospital, Bypass Road (Dr. Sameena).\nAreekode: Al Rayhan Eye Hospital, Mukkam Road, Thazhathangadi (Dr. Ameena).\nKondotty: Al Rayhan Eye Hospital, near Relief Hospital (Dr. Ajmal, Dr. Mufeeda).\nPunnayurkulam: Family Lab, opposite Santhi Hospital (Dr. Krishnendu).\nTirur: Al Rayhan Hospital, near the railway and fire stations (Dr. Fiyas Jasim).\nKozhikode: Rajeev Nagar, K.P. Chandran Road, Thiruthiyad (Dr. Liminu, Dr. Neelima).\nOnline consultation: available from anywhere in Kerala. To book, call +91 79948 84799 · WhatsApp +91 92920 25379.",
+      "keywords": "clinic evideyaanu, location, address, evide aanu clinic, map, ethra clinic und, aaraanu doctor, branches, centre",
+      "note": "Full details (timings, map, how to reach) are under Clinics & directions. Kozhikode area: the clinic sheet says Thiruthiyad; an older FAQ said Thiruvannur — confirm."
+    },
+    {
+      "id": "q6",
+      "depts": [
+        "about"
+      ],
+      "status": "green",
+      "q_ml": "ക്ലിനിക്കുകളിൽ കിടത്തിചികിത്സ (Admit) സൗകര്യം ഉണ്ടോ?",
+      "q_en": "Can patients be admitted at the clinic?",
+      "a_ml": "ഇത് ഔട്ട്-പേഷ്യന്റ് (OP) അടിസ്ഥാനത്തിലുള്ള ക്രോണിക് കെയർ സെന്ററായതിനാൽ ഇവിടെ കിടത്തിചികിത്സയ്ക്കുള്ള സൗകര്യം ഇല്ല.\nഅത്യാഹിത ഘട്ടങ്ങളിൽ രോഗികളെ ഉചിതമായ ആശുപത്രികളിലേക്ക് റെഫർ ചെയ്യുന്നതാണ്.",
+      "a_en": "Our clinics are outpatient (OP) chronic care centres, so there is no admission.\nIn an emergency, patients are referred to a suitable hospital.",
+      "keywords": "admit cheyyumo, admission, kidathi chikitsa, inpatient, room undo, ward",
+      "note": ""
+    },
+    {
+      "id": "q7",
+      "depts": [
+        "about"
+      ],
+      "status": "green",
+      "q_ml": "മുറിവ് ഡ്രസ്സിംഗ് സൗകര്യം എല്ലാ ക്ലിനിക്കുകളിലും ഉണ്ടോ?",
+      "q_en": "Is wound dressing available at every clinic?",
+      "a_ml": "പ്രമേഹ രോഗികൾക്കുള്ള മുറിവ് വൃത്തിയാക്കലും ഡ്രസ്സിംഗ് സൗകര്യവും നിലവിൽ പടിഞ്ഞാറങ്ങാടി ക്ലിനിക്കിൽ മാത്രമാണ് ലഭ്യമായിട്ടുള്ളത്.",
+      "a_en": "Wound cleaning and dressing for people with diabetes is available only at the Padinjarangadi clinic for now.",
+      "keywords": "murivu dressing, wound dressing, kaalile murivu, dressing undo, wound care",
+      "note": ""
+    },
+    {
+      "id": "q8",
+      "depts": [
+        "timings"
+      ],
+      "status": "green",
+      "q_ml": "ക്ലിനിക്ക് എപ്പോൾ തുറക്കും?",
+      "q_en": "When does the clinic open?",
+      "a_ml": "തിങ്കൾ മുതൽ ശനി വരെ രാവിലെ മുതൽ ക്ലിനിക്ക് പ്രവർത്തിക്കും. ഞായറാഴ്ച അവധിയാണ്.\nഡോക്ടർ ഉണ്ടാകുന്ന സമയം ഓരോ ക്ലിനിക്കിലും വ്യത്യസ്തമാണ്. ഏത് ക്ലിനിക്കിലേക്കാണ് വരുന്നതെന്ന് പറഞ്ഞാൽ ഡോക്ടറുടെ സമയം പറഞ്ഞുതരാം.",
+      "a_en": "Clinics are open from morning, Monday to Saturday. Sunday is a holiday.\nDoctor timings are different at each clinic. Tell us which clinic you are coming to and we'll tell you the doctor's time.",
+      "keywords": "clinic eppo thurakkum, timing, samayam, doctor eppo varum, sunday open aano, ethra mani, opening time, holiday",
+      "note": "Each doctor's exact time is on the clinic card under Clinics & directions."
+    },
+    {
+      "id": "q9",
+      "depts": [
+        "timings",
+        "visit"
+      ],
+      "status": "green",
+      "q_ml": "ആദ്യ വിസിറ്റിന് എത്ര സമയം എടുക്കും?",
+      "q_en": "How long does the first visit take?",
+      "a_ml": "ആദ്യ വിസിറ്റിന് ഏകദേശം 45 മിനിറ്റ് മുതൽ 1 മണിക്കൂർ വരെ എടുക്കും. രോഗവിവരങ്ങൾ, BP, ഷുഗർ, ശരീരഭാരം എന്നിവ എടുക്കുകയും ഡയറ്റീഷ്യനെയും ഡോക്ടറെയും കാണുകയും ചെയ്യുന്നതുകൊണ്ടാണ് ഇത്.\nഡോക്ടർ ഭക്ഷണശേഷമുള്ള ഷുഗർ (PPBS) പരിശോധന നിർദ്ദേശിച്ചാൽ, ഭക്ഷണം കഴിച്ച് 2 മണിക്കൂർ കഴിഞ്ഞാണ് സാമ്പിൾ എടുക്കുക. അതിനാൽ ആകെ 2–3 മണിക്കൂർ വരെ എടുക്കാം.",
+      "a_en": "The first visit takes about 45 minutes to 1 hour, because we take your health history, BP, sugar and weight, and you meet the dietitian and the doctor.\nIf the doctor asks for a post-meal sugar test (PPBS), the sample is taken 2 hours after food, so the visit can take 2–3 hours in total.",
+      "keywords": "ethra samayam edukkum, first visit time, ethra neram, wait cheyyano, how long",
+      "note": ""
+    },
+    {
+      "id": "q10",
+      "depts": [
+        "timings"
+      ],
+      "status": "green",
+      "q_ml": "ക്ലിനിക് സമയത്തിന് ശേഷമോ ഞായറാഴ്ചയോ സംശയങ്ങൾ ഉണ്ടായാൽ എന്തുചെയ്യും? എങ്ങനെ അപ്പോയിന്റ്മെന്റ് ബുക്ക് ചെയ്യാം?",
+      "q_en": "What if I have a question after clinic hours or on Sunday? How do I book an appointment?",
+      "a_ml": "സംശയങ്ങൾക്ക് +91 92920 25379 എന്ന നമ്പറിൽ വാട്സാപ്പ് ചെയ്യാം. ഞങ്ങളുടെ ടീം അടുത്ത പ്രവൃത്തി സമയത്ത് മറുപടി നൽകും.\nഷുഗർ വളരെ കുറയുകയോ കൂടുകയോ ചെയ്താൽ, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസം മുട്ടൽ എന്നിവ ഉണ്ടെങ്കിൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.\nഅപ്പോയിന്റ്മെന്റ് ബുക്ക് ചെയ്യാൻ: +91 79948 84799 എന്ന നമ്പറിൽ വിളിക്കാം, അല്ലെങ്കിൽ +91 92920 25379-ൽ വാട്സാപ്പ് ചെയ്യാം.",
+      "a_en": "Send your question on WhatsApp to +91 92920 25379. Our team will reply in the next working hours.\nIf your sugar is very low or very high, or you faint, have chest pain or breathlessness, go to the nearest hospital immediately.\nTo book: call +91 79948 84799 or WhatsApp +91 92920 25379.",
+      "keywords": "sunday enthu cheyyum, raathri, night contact, appointment book cheyyan, booking engane, number tharumo, whatsapp number, emergency",
+      "note": ""
+    },
+    {
+      "id": "q11",
+      "depts": [
+        "fees"
+      ],
+      "status": "green",
+      "q_ml": "ഡോക്ടറെ കാണാൻ എത്ര രൂപയാണ്?",
+      "q_en": "How much is the doctor's fee?",
+      "a_ml": "ഡോക്ടർ കൺസൾട്ടേഷൻ ഫീസ് ₹300 ആണ് — ക്ലിനിക്കിലും ഓൺലൈൻ കൺസൾട്ടേഷനും ഒരേ ഫീസ്.\nക്ലിനിക്കിൽ വരുമ്പോൾ ഈ ഫീസിൽ ഡയറ്റീഷ്യൻ കൺസൾട്ടേഷനും ബോഡി കോമ്പോസിഷൻ (Karada) സ്കാനും ഉൾപ്പെടുന്നു.",
+      "a_en": "The doctor consultation fee is ₹300 — the same at the clinic and for online consultation.\nAt the clinic, this fee also includes a dietitian consultation and a body composition (Karada) scan.",
+      "keywords": "doctor fees ethra, consultation fee, ethra roopa doctor, online fees, fee ethra, dietitian fees, karada scan, body scan charge, 300",
+      "note": ""
+    },
+    {
+      "id": "q12",
+      "depts": [
+        "fees",
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "ലാബ് ടെസ്റ്റുകൾക്ക് എത്ര രൂപയാണ്?",
+      "q_en": "How much do lab tests cost?",
+      "a_ml": "ടെസ്റ്റുകളുടെ നിരക്ക് ഓരോ ക്ലിനിക്കിലും ചെറിയ വ്യത്യാസം ഉണ്ടാകാം. നിങ്ങൾ വരുന്ന ക്ലിനിക്കും ടെസ്റ്റിന്റെ പേരും പറഞ്ഞാൽ കൃത്യമായ നിരക്ക് പറഞ്ഞുതരാം.",
+      "a_en": "Test prices can differ slightly between clinics. Tell us your clinic and the test name, and we'll tell you the exact price.",
+      "keywords": "rate ethra, test rate, ethra roopa, charge ethra, hba1c rate, lipid rate, test price, cost ethra, lab charge",
+      "note": "Caller: ask the clinic first, then open Lab test prices and give only that clinic's price. If there is no price, say: ക്ലിനിക്കിൽ ചോദിച്ച് അറിയിക്കാം (We'll check with the clinic and tell you)."
+    },
+    {
+      "id": "q13",
+      "depts": [
+        "fees"
+      ],
+      "status": "green",
+      "q_ml": "പണം എങ്ങനെ അടയ്ക്കാം?",
+      "q_en": "How can I pay?",
+      "a_ml": "UPI, കാർഡ്, അല്ലെങ്കിൽ പണമായി (cash) അടയ്ക്കാം.",
+      "a_en": "You can pay by UPI, card or cash.",
+      "keywords": "engane pay cheyyum, gpay undo, upi, card edukkumo, cash, payment, phonepe",
+      "note": ""
+    },
+    {
+      "id": "q14",
+      "depts": [
+        "fees"
+      ],
+      "status": "green",
+      "q_ml": "തുടർ ചികിത്സയ്ക്കുള്ള പാക്കേജുകൾ ഏതൊക്കെയാണ്?",
+      "q_en": "What follow-up packages are there?",
+      "a_ml": "തുടർ പരിചരണത്തിനായി 3 തരം പാക്കേജുകൾ ലഭ്യമാണ്:\n- 3 മാസത്തെ പാക്കേജ്: ചുരുങ്ങിയ കാലയളവിൽ ഷുഗർ നിയന്ത്രിക്കാനും ആരോഗ്യകരമായ ഭക്ഷണ-ജീവിതശൈലി ചിട്ടപ്പെടുത്താനും.\n- 6 മാസത്തെ പാക്കേജ്: HbA1c നിയന്ത്രണത്തിലാക്കാനുള്ള ഇടക്കാല പ്രോഗ്രാം.\n- 1 വർഷത്തെ പാക്കേജ്: ദീർഘകാല രോഗ നിയന്ത്രണത്തിനും ഹൃദയ, സ്ട്രോക്ക് പ്രശ്നങ്ങളുടെ സാധ്യത കുറയ്ക്കുന്നതിനുമുള്ള പ്ലാൻ.\nപാക്കേജുകളിൽ കൺസൾട്ടേഷൻ, ലാബ് കോർഡിനേഷൻ, ഡയറ്റ് പ്ലാൻ, ഫോളോ-അപ്പ് എന്നിവ ഉൾപ്പെടുന്നു.",
+      "a_en": "There are 3 follow-up packages:\n- 3-month package: to bring sugar into control in a short time and build healthy food and lifestyle habits.\n- 6-month package: a mid-term programme to bring HbA1c into control.\n- 1-year package: long-term control and lower risk of heart and stroke problems.\nPackages include consultation, help with lab tests, diet plan and follow-up.",
+      "keywords": "package undo, package rate, 3 month package, 6 month, 1 year, treatment cost, programme, plan",
+      "note": ""
+    },
+    {
+      "id": "q15",
+      "depts": [
+        "fees"
+      ],
+      "status": "green",
+      "q_ml": "മരുന്നുകൾ വീട്ടിൽ എത്തിച്ചു തരുമോ? ഡിസ്കൗണ്ട് ഉണ്ടോ?",
+      "q_en": "Do you deliver medicines home? Is there a discount?",
+      "a_ml": "ഡോക്ടറുടെ പ്രിസ്ക്രിപ്ഷൻ പ്രകാരമുള്ള മരുന്നുകൾ വീട്ടിലേക്ക് എത്തിച്ചു തരുന്നു. അടുത്തുള്ള സ്ഥലങ്ങളിൽ ഹോം ഡെലിവറിയും ദൂരെയുള്ള സ്ഥലങ്ങളിൽ കൊറിയർ സേവനവും ലഭ്യമാണ്.\nSugarCARE Clinics-ലെ രോഗികൾ മരുന്ന് റീഫിൽ ചെയ്യുമ്പോൾ മരുന്ന് ബില്ലിന്മേൽ 15% ഡിസ്കൗണ്ടും സൗജന്യ ഡെലിവറിയും ലഭിക്കും. (മരുന്നുകൾ സൗജന്യമല്ല.)\nഫ്രിഡ്ജിൽ സൂക്ഷിക്കേണ്ട മരുന്നുകൾ (ഉദാ: ഇൻസുലിൻ) കൊറിയർ വഴി അയക്കില്ല; ഇവ ക്ലിനിക്കിൽ നിന്ന് നേരിട്ട് വാങ്ങാം.",
+      "a_en": "Medicines prescribed by the doctor can be delivered home — home delivery nearby, courier for farther places.\nSugarCARE Clinics patients refilling their medicines get 15% off the medicine bill and free delivery. (Medicines are not free.)\nMedicines that need a fridge (e.g. insulin) are not sent by courier; please collect them from the clinic.",
+      "keywords": "marunnu veettil ethikkumo, delivery undo, courier, discount undo, 15 percent, refill, pharmacy, medicine delivery",
+      "note": ""
+    },
+    {
+      "id": "q16",
+      "depts": [
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "ക്ലിനിക്കുകളിൽ നേരിട്ട് ലഭ്യമാകുന്ന പരിശോധനകൾ ഏതൊക്കെയാണ്?",
+      "q_en": "Which checks can be done at the clinic?",
+      "a_ml": "ശരീരഭാരം, ബി.എം.ഐ (BMI), രക്തസമ്മർദ്ദം (BP), ഷുഗർ (GRBS), ശരീരത്തിലെ കൊഴുപ്പിന്റെയും മസിലുകളുടെയും അളവ് അറിയുന്ന ബോഡി കോമ്പോസിഷൻ അനാലിസിസ്, കാലിലെ രക്തയോട്ടം അറിയുന്ന ABI പരിശോധന, പാദ പരിശോധന എന്നിവ ലഭ്യമാണ്.\nഡോക്ടർ നിർദ്ദേശിക്കുന്ന ലാബ് ടെസ്റ്റുകൾക്കുള്ള സാമ്പിളും ക്ലിനിക്കിൽ നിന്ന് എടുക്കുന്നതാണ്.",
+      "a_en": "Weight, BMI, blood pressure (BP), sugar (GRBS), body composition analysis (fat and muscle), ABI test (blood flow in the legs) and foot examination.\nSamples for lab tests ordered by the doctor are also taken at the clinic.",
+      "keywords": "enthokke test cheyyum, bp check, body composition, abi test, foot exam, grbs, clinic checks, karada",
+      "note": ""
+    },
+    {
+      "id": "q17",
+      "depts": [
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "ലാബ് ടെസ്റ്റുകൾ എങ്ങനെയാണ് ചെയ്യുന്നത്? HbA1c-ക്ക് പകരം FBS മാത്രം മതിയോ?",
+      "q_en": "How are lab tests done? Is FBS enough instead of HbA1c?",
+      "a_ml": "ലാബ് ടെസ്റ്റുകൾ: രോഗിയെ പരിശോധിച്ച ശേഷം ഡോക്ടറാണ് ആവശ്യമുള്ള ലാബ് ടെസ്റ്റുകൾ (HbA1c, FBS, PPBS, Lipid Profile, RFT, LFT തുടങ്ങിയവ) നിർദ്ദേശിക്കുന്നത്.\nHbA1c-യും FBS-ഉം: ഫാസ്റ്റിംഗ് ബ്ലഡ് ഷുഗർ (FBS) ആ ദിവസത്തെ ഷുഗർ നില കാണിക്കുന്നു. HbA1c കഴിഞ്ഞ 3 മാസത്തെ ശരാശരി ഷുഗർ നില വ്യക്തമാക്കുന്നു. ചികിത്സ ശരിയായി നിരീക്ഷിക്കാൻ രണ്ടും ആവശ്യമാണ്.",
+      "a_en": "The doctor orders the lab tests you need (HbA1c, FBS, PPBS, lipid profile, RFT, LFT and others) after seeing you.\nFasting blood sugar (FBS) shows your sugar on that day. HbA1c shows your average sugar over the last 3 months. Both are needed to follow your treatment properly.",
+      "keywords": "hba1c venno, fbs mathiyo, 3 maasathe sugar, lab test engane, which tests",
+      "note": ""
+    },
+    {
+      "id": "q18",
+      "depts": [
+        "lab",
+        "fasting"
+      ],
+      "status": "amber",
+      "q_ml": "ബ്ലഡ് ടെസ്റ്റിന് മുമ്പ് ഭക്ഷണം കഴിക്കാമോ?",
+      "q_en": "Can I eat before a blood test?",
+      "a_ml": "ഈ ടെസ്റ്റുകൾ ഭക്ഷണം കഴിക്കുന്നതിന് മുമ്പ് (വെറും വയറ്റിൽ) ചെയ്യണം:\n- ഫാസ്റ്റിംഗ് ബ്ലഡ് ഷുഗർ (FBS)\n- ലിപിഡ് പ്രൊഫൈൽ (ഫാസ്റ്റിംഗ്)\n- OGTT\n- ഫാസ്റ്റിംഗ് ഇൻസുലിൻ\n- C-പെപ്റ്റൈഡ് (ഫാസ്റ്റിംഗ്)\n- HOMA-IR\nതലേന്ന് രാത്രി ഭക്ഷണത്തിന് ശേഷം 8–10 മണിക്കൂർ ഒന്നും കഴിക്കരുത്; വെള്ളം കുടിക്കാം.\nഷുഗറിന്റെ ഗുളികയോ ഇൻസുലിനോ എടുക്കുന്നവർ, സാമ്പിൾ കൊടുത്ത ശേഷം മാത്രം മരുന്ന് കഴിക്കുക; മരുന്ന് കഴിച്ച ഉടൻ ഭക്ഷണം കഴിക്കുക.\nഭക്ഷണശേഷമുള്ള ഷുഗർ (PPBS): ഭക്ഷണം കഴിച്ച് കൃത്യം 2 മണിക്കൂർ കഴിഞ്ഞ് സാമ്പിൾ കൊടുക്കണം.\nHbA1c-ക്ക് വെറും വയറ്റിൽ വരേണ്ടതില്ല.",
+      "a_en": "These tests must be done before food (on an empty stomach):\n- Fasting blood sugar (FBS)\n- Lipid profile (fasting)\n- OGTT\n- Fasting insulin\n- C-peptide (fasting)\n- HOMA-IR\nDon't eat anything for 8–10 hours after dinner the night before; you can drink water.\nIf you take sugar tablets or insulin, take them only after giving the sample, and eat soon after.\nPost-meal sugar (PPBS): give the sample exactly 2 hours after food.\nHbA1c does not need fasting.",
+      "keywords": "fasting venno, food kazhikkamo, verum vayattil, empty stomach, fasting test, before food, bhakshanam kazhichu varamo, ppbs time, fbs",
+      "note": "Waiting for Dr. Rakesh's sign-off (fasting hours and the medicine line)."
+    },
+    {
+      "id": "q19",
+      "depts": [
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "ലാബ് റിപ്പോർട്ട് എപ്പോൾ കിട്ടും?",
+      "q_en": "When will I get my lab report?",
+      "a_ml": "ഓരോ ടെസ്റ്റിനും റിപ്പോർട്ട് കിട്ടാൻ എടുക്കുന്ന സമയം വ്യത്യസ്തമാണ്. സാമ്പിൾ എടുക്കുമ്പോഴോ ബിൽ അടയ്ക്കുമ്പോഴോ ലാബ് സ്റ്റാഫ് സമയം അറിയിക്കും.\nറിപ്പോർട്ട് ക്ലിനിക്കിൽ നിന്ന് നേരിട്ട് വാങ്ങാം, വാട്സാപ്പ് വഴിയും അയച്ചുതരും.",
+      "a_en": "Report time is different for each test. Lab staff will tell you the time when the sample is taken or at billing.\nYou can collect the report at the clinic, and we also send it on WhatsApp.",
+      "keywords": "report eppo kittum, result eppo, report whatsapp il ayakkumo, report kittan ethra samayam, result time",
+      "note": "Where a clinic's list gives a result time, it is shown in Lab test prices."
+    },
+    {
+      "id": "q20",
+      "depts": [
+        "visit"
+      ],
+      "status": "green",
+      "q_ml": "വരുമ്പോൾ എന്തൊക്കെ കൊണ്ടുവരണം?",
+      "q_en": "What should I bring?",
+      "a_ml": "ഇപ്പോൾ കഴിക്കുന്ന മരുന്നുകൾ (അല്ലെങ്കിൽ അവയുടെ കവർ), പഴയ കുറിപ്പടികൾ, ലാബ് റിപ്പോർട്ടുകൾ ഉണ്ടെങ്കിൽ അവ കൊണ്ടുവരിക.",
+      "a_en": "Bring the medicines you take now (or their covers), old prescriptions, and lab reports if you have them.",
+      "keywords": "enthokke kondu varanam, old report, pazhaya prescription, marunnu kondu varano, documents",
+      "note": ""
+    },
+    {
+      "id": "q21",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "പ്രമേഹം പൂർണ്ണമായി മാറുമോ?",
+      "q_en": "Will diabetes go away completely?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "prameham maarumo, cure undo, sugar poornamayi maarumo, remission, reversal",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q22",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "ഷുഗർ നോർമൽ ആയാൽ മരുന്നു നിർത്താമോ?",
+      "q_en": "Can I stop my medicine if my sugar is normal?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "marunnu nirthamo, sugar normal aayi, tablet stop, medicine kurakkamo",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q23",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "പ്രമേഹ മരുന്നുകൾ കഴിക്കുമ്പോൾ ക്ഷീണമോ തളർച്ചയോ തോന്നിയാൽ എന്തുചെയ്യണം?",
+      "q_en": "What should I do if I feel tired or weak on diabetes medicines?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "ksheenam, thalarcha, tired, weakness, side effect, low sugar",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q24",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "ക്ഷീണം ഉള്ള ദിവസം insulin ഒഴിവാക്കാമോ?",
+      "q_en": "Can I skip insulin on a day I feel tired?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "insulin ozhivakkamo, insulin skip, insulin edukkano, sick day",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q25",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "മരുന്നു കഴിച്ചാൽ kidney-യെ ബാധിക്കുമോ?",
+      "q_en": "Will medicines affect my kidneys?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "kidney baadhikkumo, marunnu kidney, kidney damage, vrikka",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q26",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "പ്രമേഹം പാരമ്പര്യമായി വരുമോ?",
+      "q_en": "Is diabetes hereditary?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "paarambaryam, family history, makkalkku varumo, hereditary",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q27",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "കാഴ്ച മങ്ങൽ, കാലിലെ തരിപ്പ്, മുറിവുകൾ ഉണങ്ങാതിരിക്കൽ എന്നിവയ്ക്ക് എന്താണ് ചെയ്യേണ്ടത്?",
+      "q_en": "What to do about blurred vision, tingling in the feet or wounds that don't heal?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "kaazhcha mangal, kaal tharippu, murivu unangunilla, numbness, eye problem, neuropathy",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q28",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "ഹാർട്ട് അറ്റാക്ക്, സ്ട്രോക്ക്, കിഡ്നി പ്രശ്നങ്ങൾ ഉള്ളവർക്ക് ഈ ചികിത്സ എങ്ങനെ സഹായകരമാകും?",
+      "q_en": "How does this treatment help people with heart attack, stroke or kidney problems?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "heart attack, stroke, kidney problem, hridayam, dialysis",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q29",
+      "depts": [
+        "health"
+      ],
+      "status": "red",
+      "q_ml": "ഫ്രോസൻ ഷോൾഡർ പ്രമേഹവുമായി ബന്ധപ്പെട്ടിട്ടുണ്ടോ?",
+      "q_en": "Is frozen shoulder related to diabetes?",
+      "a_ml": "ഇത് നിങ്ങളുടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട ചോദ്യമാണ്. ഞങ്ങളുടെ കോർഡിനേറ്റർ എത്രയും വേഗം (പ്രവൃത്തി സമയത്ത്) വിളിക്കും.\nഅതുവരെ ഡോക്ടറുടെ നിർദ്ദേശമില്ലാതെ മരുന്നോ ഇൻസുലിനോ നിർത്തുകയോ മാറ്റുകയോ ചെയ്യരുത്.\nഷുഗർ വളരെ കുറയുകയോ, തലകറക്കം, ബോധക്ഷയം, നെഞ്ചുവേദന, ശ്വാസംമുട്ടൽ എന്നിവ ഉണ്ടാവുകയോ ചെയ്താൽ ഉടൻ അടുത്തുള്ള ആശുപത്രിയിൽ പോകുക.",
+      "a_en": "This is a health question. Our coordinator will call you as soon as possible (during working hours).\nUntil then, don't stop or change your medicines or insulin without the doctor's advice.\nIf your sugar is very low, or you feel dizzy, faint, or have chest pain or breathlessness, go to the nearest hospital now.",
+      "keywords": "frozen shoulder, tholu vedana, shoulder pain",
+      "note": "Don't give advice on the call. Read this reply, then create a call-back for the coordinator."
+    },
+    {
+      "id": "q30",
+      "depts": [
+        "food"
+      ],
+      "status": "amber",
+      "q_ml": "ഭക്ഷണക്രമം എങ്ങനെയാണ് തയ്യാറാക്കുന്നത്?",
+      "q_en": "How is the diet plan made?",
+      "a_ml": "ഓരോരുത്തരുടെയും BMI, ബോഡി കോമ്പോസിഷൻ, ലാബ് റിപ്പോർട്ടുകൾ എന്നിവ നോക്കി ക്ലിനിക്കിലെ ഡയറ്റീഷ്യൻ വ്യക്തിഗത ഡയറ്റ് ചാർട്ട് തയ്യാറാക്കി നൽകുന്നു.",
+      "a_en": "The clinic dietitian makes a personal diet chart based on your BMI, body composition and lab reports.",
+      "keywords": "diet plan, diet chart, bhakshana kramam, dietitian, food plan",
+      "note": ""
+    },
+    {
+      "id": "q31",
+      "depts": [
+        "food",
+        "fasting"
+      ],
+      "status": "amber",
+      "q_ml": "ചായ കുടിക്കാമോ?",
+      "q_en": "Can I drink tea?",
+      "a_ml": "പഞ്ചസാര ഇല്ലാതെ ചായ കുടിക്കാം; ദിവസം 2 കപ്പ് വരെ മതി. ശർക്കര, തേൻ എന്നിവയും പഞ്ചസാര പോലെ തന്നെയാണ്.\nവെറും വയറ്റിൽ ചെയ്യേണ്ട ബ്ലഡ് ടെസ്റ്റിന് മുമ്പ് ചായയും കാപ്പിയും കുടിക്കരുത്; വെള്ളം മാത്രം കുടിക്കാം.",
+      "a_en": "Yes, tea without sugar — up to 2 cups a day. Jaggery and honey count the same as sugar.\nBefore a fasting blood test, don't drink tea or coffee; only water.",
+      "keywords": "chaaya kudikkamo, tea, coffee, kaapi, sugar illatha chaaya, sarkkara, honey",
+      "note": ""
+    },
+    {
+      "id": "q32",
+      "depts": [
+        "food"
+      ],
+      "status": "amber",
+      "q_ml": "ഫ്രൂട്ട്സ് കഴിക്കാമോ? എന്തൊക്കെ കഴിക്കാം?",
+      "q_en": "Can I eat fruits? Which ones?",
+      "a_ml": "കഴിക്കാം. ഒരു സമയത്ത് ഒരു ചെറിയ പഴം അല്ലെങ്കിൽ ഒരു ചെറിയ ബൗൾ മതി. പേരക്ക, ആപ്പിൾ, ഓറഞ്ച്, പപ്പായ, മാതളം എന്നിവ നല്ലതാണ്.\nജ്യൂസ് ഒഴിവാക്കുക; പഴം മുഴുവനായി കഴിക്കുക.\nമാമ്പഴം, ചക്കപ്പഴം, മുന്തിരി, വലിയ പഴം എന്നിവ വളരെ കുറച്ച് മാത്രം കഴിക്കുക.",
+      "a_en": "Yes. One small fruit or one small bowl at a time. Guava, apple, orange, papaya and pomegranate are good.\nAvoid juice; eat the whole fruit.\nEat mango, ripe jackfruit, grapes and large bananas only in small amounts.",
+      "keywords": "fruits kazhikkamo, pazham, banana, mango, maanga, chakka, juice, apple, guava",
+      "note": ""
+    },
+    {
+      "id": "q33",
+      "depts": [
+        "food"
+      ],
+      "status": "amber",
+      "q_ml": "ചപ്പാത്തി കഴിച്ചാൽ ഷുഗർ വരുമോ?",
+      "q_en": "Will eating chapati raise my sugar?",
+      "a_ml": "ചപ്പാത്തിയും ചോറ് പോലെ ഷുഗർ കൂട്ടുന്ന ഭക്ഷണമാണ്; കൂടുതൽ കഴിച്ചാൽ ഷുഗർ കൂടും. എത്ര കഴിക്കുന്നു എന്നതാണ് പ്രധാനം.\nഒരു നേരം 2 ചപ്പാത്തി, ധാരാളം പച്ചക്കറിയും, പയർ, മുട്ട, മീൻ പോലുള്ള പ്രോട്ടീനും കൂടെ കഴിക്കുക.",
+      "a_en": "Chapati raises sugar just like rice; eating more raises sugar more. How much you eat matters most.\nHave 2 chapatis per meal with plenty of vegetables and some protein such as pulses, egg or fish.",
+      "keywords": "chapathi, chapati, wheat, gothambu, choru, rice, sugar koodumo",
+      "note": ""
+    },
+    {
+      "id": "q34",
+      "depts": [
+        "food"
+      ],
+      "status": "amber",
+      "q_ml": "റാഗി / ചാമ കഴിച്ചാൽ ഷുഗർ മാറുമോ?",
+      "q_en": "Will ragi or little millet cure sugar?",
+      "a_ml": "ഇല്ല. ഒരു ഭക്ഷണം കൊണ്ടും പ്രമേഹം മാറില്ല.\nറാഗിയിലും ചാമയിലും നാരുകൾ (Fibre) കൂടുതലുള്ളതിനാൽ നല്ലതാണ്. എങ്കിലും അതും ചോറ് പോലെ ഷുഗർ കൂട്ടും; അളവ് ശ്രദ്ധിക്കണം.",
+      "a_en": "No. No single food cures diabetes.\nRagi and millets have more fibre, so they are good. But they also raise sugar like rice, so watch the amount.",
+      "keywords": "ragi, chaama, millet, sugar maarumo, muthari, oats",
+      "note": ""
+    },
+    {
+      "id": "q35",
+      "depts": [
+        "food"
+      ],
+      "status": "amber",
+      "q_ml": "റാഗി കുറച്ചു കഴിക്കാമോ?",
+      "q_en": "Can I eat ragi in small amounts?",
+      "a_ml": "കഴിക്കാം. ചോറിനോ ചപ്പാത്തിക്കോ പകരമായി, അളവ് കുറച്ച് കഴിക്കുക. കൂടുതൽ കഴിക്കരുത്.\nറാഗി കുറുക്കിൽ പഞ്ചസാരയോ ശർക്കരയോ ചേർക്കരുത്.",
+      "a_en": "Yes. Eat it in a small amount in place of rice or chapati, not extra.\nDon't add sugar or jaggery to ragi porridge.",
+      "keywords": "ragi kurukku, ragi kazhikkamo, muthari, ragi porridge",
+      "note": ""
+    },
+    {
+      "id": "q36",
+      "depts": [
+        "food"
+      ],
+      "status": "amber",
+      "q_ml": "മുട്ട, പാൽ, ചിക്കൻ, പയറു വർഗ്ഗങ്ങൾ, കിഴങ്ങു വർഗ്ഗങ്ങൾ കഴിക്കാമോ?",
+      "q_en": "Can I eat egg, milk, chicken, pulses and root vegetables?",
+      "a_ml": "- മുട്ട: കഴിക്കാം; ദിവസം 1 മുട്ട. പുഴുങ്ങിയോ ഓംലെറ്റ് ആയോ, എണ്ണ കുറച്ച്.\n- പാൽ: പഞ്ചസാര ഇല്ലാതെ, ദിവസം 1–2 ഗ്ലാസ്.\n- ചിക്കൻ: കറിയോ ഗ്രിൽ ചെയ്തതോ കഴിക്കാം; വറുത്തത് ഒഴിവാക്കുക.\n- പയറു വർഗ്ഗങ്ങൾ: നല്ലതാണ്; ദിവസവും ഉൾപ്പെടുത്താം.\n- കിഴങ്ങു വർഗ്ഗങ്ങൾ (കപ്പ, ഉരുളക്കിഴങ്ങ്): ഷുഗർ കൂട്ടും. ചോറിന് പകരമായി മാത്രം, കുറച്ച് കഴിക്കുക; ചോറിനൊപ്പം ഒരുമിച്ച് കഴിക്കരുത്.\nകിഡ്നി രോഗം ഉള്ളവർക്ക് പയർ, പാൽ, ചില പഴങ്ങൾ എന്നിവയിൽ നിയന്ത്രണം വേണ്ടിവരും; ഡയറ്റീഷ്യന്റെ പ്ലാൻ അനുസരിച്ച് മാത്രം കഴിക്കുക.",
+      "a_en": "- Egg: yes, 1 a day — boiled or as an omelette with little oil.\n- Milk: without sugar, 1–2 glasses a day.\n- Chicken: curry or grilled; avoid fried.\n- Pulses: good; include them every day.\n- Root vegetables (tapioca, potato): they raise sugar. Eat a small amount only in place of rice, not together with rice.\nPeople with kidney disease may need limits on pulses, milk and some fruits; follow your dietitian's plan.",
+      "keywords": "mutta, egg, paal, milk, chicken, payar, pulses, kizhangu, kappa, tapioca, potato, meen, fish",
+      "note": ""
+    },
+    {
+      "id": "q37",
+      "depts": [
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "വീട്ടിൽ വന്ന് ബ്ലഡ് സാമ്പിൾ എടുക്കുമോ?",
+      "q_en": "Do you collect blood samples from home?",
+      "a_ml": "ഇല്ല. നിലവിൽ വീട്ടിൽ വന്ന് സാമ്പിൾ എടുക്കുന്ന സൗകര്യം (Home Collection) ഇല്ല. ലാബ് ടെസ്റ്റുകൾക്കുള്ള സാമ്പിൾ ക്ലിനിക്കിൽ വന്ന് കൊടുക്കാം.",
+      "a_en": "No. Home collection is not available now. Please come to the clinic to give samples for lab tests.",
+      "keywords": "veettil vannu sample edukkumo, home collection, veettil vannu blood edukkumo, home visit",
+      "note": ""
+    },
+    {
+      "id": "q38",
+      "depts": [
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "ഷുഗർ എത്ര വേണം? നോർമൽ അളവുകൾ എന്തൊക്കെയാണ്?",
+      "q_en": "What are normal sugar levels?",
+      "a_ml": "പ്രമേഹം ഇല്ലാത്തവരിൽ സാധാരണ അളവുകൾ (ADA അന്താരാഷ്ട്ര മാനദണ്ഡം):\n- വെറും വയറ്റിൽ ഷുഗർ (FBS): 100 mg/dL-ൽ താഴെ. 100–125 = പ്രീ-ഡയബറ്റിസ്. 126 അല്ലെങ്കിൽ അതിൽ കൂടുതൽ = പ്രമേഹം.\n- ഭക്ഷണം കഴിച്ച് 2 മണിക്കൂർ കഴിഞ്ഞ് (PPBS / OGTT): 140 mg/dL-ൽ താഴെ. 140–199 = പ്രീ-ഡയബറ്റിസ്. 200 അല്ലെങ്കിൽ അതിൽ കൂടുതൽ = പ്രമേഹം.\n- HbA1c: 5.7%-ൽ താഴെ. 5.7–6.4% = പ്രീ-ഡയബറ്റിസ്. 6.5% അല്ലെങ്കിൽ അതിൽ കൂടുതൽ = പ്രമേഹം.\nപ്രമേഹം ഉള്ള മിക്കവർക്കും ലക്ഷ്യം: HbA1c 7%-ൽ താഴെ; ഭക്ഷണത്തിന് മുമ്പ് 80–130 mg/dL; ഭക്ഷണം കഴിച്ച് 1–2 മണിക്കൂർ കഴിഞ്ഞ് 180 mg/dL-ൽ താഴെ. ഓരോരുത്തരുടെയും ലക്ഷ്യം ഡോക്ടർ തീരുമാനിക്കും.",
+      "a_en": "Normal levels for people without diabetes (ADA, international standard):\n- Fasting sugar (FBS): below 100 mg/dL. 100–125 = prediabetes. 126 or more = diabetes.\n- 2 hours after food (PPBS / OGTT): below 140 mg/dL. 140–199 = prediabetes. 200 or more = diabetes.\n- HbA1c: below 5.7%. 5.7–6.4% = prediabetes. 6.5% or more = diabetes.\nTarget for most people with diabetes: HbA1c below 7%; before meals 80–130 mg/dL; 1–2 hours after a meal below 180 mg/dL. The doctor decides each person's own target.",
+      "keywords": "sugar ethra venam, normal sugar ethra, hba1c ethra venam, fasting sugar normal, sugar level, normal range, prediabetes",
+      "note": "If the caller gives their OWN number and asks 'is this OK?', give these values only. Never say 'your sugar is fine / bad'."
+    },
+    {
+      "id": "q39",
+      "depts": [
+        "lab"
+      ],
+      "status": "green",
+      "q_ml": "HbA1c എന്താണ്? അതിന്റെ നോർമൽ അളവ് എത്രയാണ്?",
+      "q_en": "What is HbA1c? What is the normal range?",
+      "a_ml": "HbA1c കഴിഞ്ഞ 3 മാസത്തെ രക്തത്തിലെ ശരാശരി ഷുഗർ നില കാണിക്കുന്ന ബ്ലഡ് ടെസ്റ്റാണ്. ഇതിന് വെറും വയറ്റിൽ വരേണ്ടതില്ല.\nഅന്താരാഷ്ട്ര അംഗീകൃത അളവുകൾ (ADA):\n- 5.7%-ൽ താഴെ = നോർമൽ\n- 5.7% മുതൽ 6.4% വരെ = പ്രീ-ഡയബറ്റിസ്\n- 6.5% അല്ലെങ്കിൽ അതിൽ കൂടുതൽ = പ്രമേഹം\nപ്രമേഹം ഉള്ള മിക്കവർക്കും ലക്ഷ്യം 7%-ൽ താഴെയാണ്. ഓരോരുത്തരുടെയും ലക്ഷ്യം ഡോക്ടർ തീരുമാനിക്കും.\nസാധാരണയായി 3 മാസത്തിലൊരിക്കൽ HbA1c പരിശോധിക്കുന്നു.",
+      "a_en": "HbA1c is a blood test that shows your average blood sugar over the last 3 months. It doesn't need fasting.\nInternationally accepted ranges (ADA):\n- Below 5.7% = normal\n- 5.7% to 6.4% = prediabetes\n- 6.5% or more = diabetes\nFor most people with diabetes, the target is below 7%. The doctor decides each person's own target.\nHbA1c is usually checked every 3 months.",
+      "keywords": "hba1c enthaanu, hba1c ethra venam, 3 maasathe sugar, a1c test, hba1c normal, hba1c range",
+      "note": ""
+    }
+  ]
+}

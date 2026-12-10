@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SugarCARE Help Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="top-row">
+    <a class="brand" href="#/" aria-label="SugarCARE Help Desk, home">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-text">SugarCARE Help Desk <span class="ml brand-ml">സഹായം</span></span>
+    </a>
+    <div class="lang" role="group" aria-label="Answer language">
+      <button type="button" data-lang="both" aria-pressed="true" aria-label="Malayalam and English"><span class="l-long">മലയാളം + English</span><span class="l-short">ML+EN</span></button>
+      <button type="button" data-lang="ml" aria-pressed="false" aria-label="Malayalam only"><span class="l-long">മലയാളം</span><span class="l-short">ML</span></button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English only"><span class="l-long">English</span><span class="l-short">EN</span></button>
+    </div>
+  </div>
+  <div class="search-wrap" role="search">
+    <label for="q" class="sr-only">Search questions, tests and clinics</label>
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+      placeholder="Search: HbA1c rate · fasting venno · Kozhikode · ഫീസ്">
+    <button type="button" id="q-clear" class="q-clear" aria-label="Clear search" hidden>✕</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="side" aria-label="Sections">
+    <ul id="nav"></ul>
+  </nav>
+  <main id="main" tabindex="-1">
+    <div id="view"><p class="loading">Loading…</p></div>
+  </main>
+</div>
+
+<footer class="foot" id="foot"></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
