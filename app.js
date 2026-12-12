@@ -7,7 +7,7 @@
 
   var FILES = { faq: 'data/faq.json', clinics: 'data/clinics.json', labs: 'data/lab-tests.json' };
   var DATA = null;
-  var S = { lang: 'both', clinic: '', labQuery: '', labGroup: '', open: {} };
+  var S = { lang: 'both', theme: 'system', clinic: '', labQuery: '', labGroup: '', open: {} };
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -86,6 +86,11 @@
 
   function start() {
     var saved = store('lang'); if (saved === 'ml' || saved === 'en' || saved === 'both') S.lang = saved;
+    var th = store('theme'); if (th === 'light' || th === 'dark') S.theme = th;
+    applyTheme();
+    $$('.theme button').forEach(function (b) {
+      b.addEventListener('click', function () { S.theme = b.getAttribute('data-theme-set'); store('theme', S.theme); applyTheme(); });
+    });
     var sc = store('clinic'); if (sc) S.clinic = sc;
     applyLang();
     if (location.protocol === 'file:') {
@@ -181,6 +186,13 @@
     res.sort(function (a, b) { return b.score - a.score; });
     if (res.length) { var top = res[0].score; res = res.filter(function (r) { return r.score >= Math.min(1.5, top * 0.35); }); }
     return res;
+  }
+
+  // ---------- colour theme: system (default) / light / dark ----------
+  function applyTheme() {
+    var root = document.documentElement;
+    if (S.theme === 'light' || S.theme === 'dark') root.setAttribute('data-theme', S.theme); else root.removeAttribute('data-theme');
+    $$('.theme button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-set') === S.theme)); });
   }
 
   // ---------- language ----------
