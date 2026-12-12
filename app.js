@@ -269,8 +269,10 @@
     if (open) {
       panel = '<div class="qpanel" id="p-' + esc(q.id) + '">' +
         '<span class="status ' + esc(q.status) + '"><span aria-hidden="true">' + st.icon + '</span>' + esc(st.en) + '</span>' +
-        (showML() ? answerBlock('ml', 'മലയാളം', q.a_ml, query, q.id) : '') +
-        (showEN() ? answerBlock('en', 'English', q.a_en, query, q.id) : '') +
+        (!String(q.a_ml || '').trim() && !String(q.a_en || '').trim()
+          ? '<div class="notice warn"><p><b>Answer not added yet.</b> Don\'t guess — see the note below.</p></div>'
+          : (showML() && String(q.a_ml || '').trim() ? answerBlock('ml', 'മലയാളം', q.a_ml, query, q.id) : '') +
+            (showEN() && String(q.a_en || '').trim() ? answerBlock('en', 'English', q.a_en, query, q.id) : '')) +
         (q.note ? '<div class="staff-note"><b>For staff:</b> ' + hl(q.note, query) + '</div>' : '') +
         qLinks(q) + '</div>';
     }

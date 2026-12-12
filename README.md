@@ -51,7 +51,7 @@ If a clinic has no price for a test, the site shows the **DM Pro default price m
 
 ## Data still to confirm (as of 10 Dec 2026)
 
-- **Lab prices:** only Padinjarangadi (35 common tests), Chemmad and Areekode have their own price lists. Edappal, Kondotty, Punnayurkulam, Tirur and Kozhikode show DM Pro defaults marked "not confirmed".
+- **Lab prices:** only Padinjarangadi (34 common tests), Chemmad and Areekode have their own price lists. Edappal, Kondotty, Punnayurkulam, Tirur and Kozhikode show DM Pro defaults marked "not confirmed".
 - **Chemmad:** TSH, sodium, potassium and IgE have two prices (in-house list vs outside-lab board). The site shows the in-house price with a warning.
 - **Fasting rules:** set only for the tests in FAQ Q18 (Dr. Rakesh to confirm the full list). Other tests say "Fasting: not set — ask lab".
 - **How to reach:** written only for Kozhikode and Tirur, marked "Draft — clinic staff to confirm". Other clinics say "Not added yet".

@@ -2,7 +2,7 @@
   "_how_to_edit": "One block per test. To set a clinic's price, add or edit a line in 'prices', e.g. \"kondotty\": {\"price\": 400, \"where\": \"In-house\", \"time\": \"1 day\"}. Clinic ids are in clinics.json. fasting: \"yes\", \"after_food\", \"no\" or \"\" (not set). default_price = DM Pro default, shown only when a clinic has no price, marked 'not confirmed'. Use null for no price.",
   "updated": "2026-12-10",
   "sources": {
-    "padinjarangadi": "Lab software export (Mass-test-list_3.xlsx) — 35 common tests copied here; the full list has 202 tests.",
+    "padinjarangadi": "Lab software export (Mass-test-list_3.xlsx) — 34 common tests copied here; the full list has 202 tests.",
     "chemmad": "In-house printed list + outside-lab board — Jithin confirmed current, 13 Nov 2026.",
     "areekode": "In-house board — Jithin confirmed current, 13 Nov 2026.",
     "default": "DM Pro test catalog default prices (Oct 2026) — not a clinic price."

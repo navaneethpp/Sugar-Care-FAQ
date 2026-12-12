@@ -1,6 +1,6 @@
 {
   "_how_to_edit": "Edit the text inside the quotes only. Keep every comma and bracket. New line inside an answer = \\n. A line starting with '- ' shows as a bullet. status: green = read out as written, amber = general info, needs sign-off, red = health question, don't advise. depts = which left-menu sections show this question (ids from 'departments').",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "departments": [
     {
       "id": "clinics",
@@ -585,6 +585,33 @@
       "a_en": "HbA1c is a blood test that shows your average blood sugar over the last 3 months. It doesn't need fasting.\nInternationally accepted ranges (ADA):\n- Below 5.7% = normal\n- 5.7% to 6.4% = prediabetes\n- 6.5% or more = diabetes\nFor most people with diabetes, the target is below 7%. The doctor decides each person's own target.\nHbA1c is usually checked every 3 months.",
       "keywords": "hba1c enthaanu, hba1c ethra venam, 3 maasathe sugar, a1c test, hba1c normal, hba1c range",
       "note": ""
+    },
+    {
+      "id": "q40",
+      "depts": [
+        "about",
+        "fees"
+      ],
+      "status": "amber",
+      "q_ml": "ഇവിടെ ഏതൊക്കെ വാക്സിനുകൾ (കുത്തിവെപ്പുകൾ) ലഭ്യമാണ്?",
+      "q_en": "What vaccines are available here?",
+      "a_ml": "",
+      "a_en": "",
+      "keywords": "vaccine, vaccination, vaccine undo, kuthivayppu, kuthiveppu, flu vaccine, flu shot, influenza, pneumonia vaccine, pneumococcal, hepatitis b vaccine, shingles, injection, prathirodha kuthiveppu, വാക്സിൻ, കുത്തിവെപ്പ്",
+      "note": "Answer not added yet. Don't guess which vaccines or prices. Take the caller's name and number and tell them the clinic team will call back with the details."
+    },
+    {
+      "id": "q41",
+      "depts": [
+        "lab"
+      ],
+      "status": "amber",
+      "q_ml": "ഓരോ ടെസ്റ്റിന്റെയും നോർമൽ അളവുകൾ എത്രയാണ്?",
+      "q_en": "What are the normal values for each test?",
+      "a_ml": "",
+      "a_en": "",
+      "keywords": "normal value, normal range, normal ethra, normal aano, test normal, report normal, body test, body composition normal, body fat normal, muscle, bmi normal, cholesterol normal, creatinine normal, thyroid normal, range ethra, നോർമൽ അളവ്",
+      "note": "Answer not added yet. Don't guess any normal value. Sugar and HbA1c normal values are in Q38 and Q39. For other tests, take the caller's name and number and tell them the coordinator will call back. Never say whether the caller's own number is good or bad."
     }
   ]
 }
