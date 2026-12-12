@@ -299,6 +299,33 @@ mark { background: var(--mark-bg); color: var(--paper); border-radius: 2px; padd
   .search-wrap { margin-top: 8px; }
   .search-wrap input { padding-top: 10px; padding-bottom: 10px; }
 }
+/* ---------- screen-size fixes (12 Dec 2026) ---------- */
+/* wide screens: keep the header lined up with the page below (same 1400px column) */
+.top { padding-left: max(20px, calc((100% - 1368px) / 2)); padding-right: max(20px, calc((100% - 1368px) / 2)); }
+.brand-text { white-space: nowrap; }
+@media (max-width: 900px) {
+  .top { padding-left: 12px; padding-right: 12px; }
+}
+/* small tablets / big phones: short language labels so the header stays one row */
+@media (max-width: 680px) {
+  .l-long { display: none; } .l-short { display: inline; }
+}
+/* small phones (most Android phones are 360px wide): logo mark only, tighter buttons, no sideways scroll */
+@media (max-width: 420px) {
+  .brand-text { display: none; }
+  .top-row { gap: 6px; }
+  .controls { gap: 4px; }
+  .theme, .lang { padding: 2px; }
+  .theme button { padding: 4px 6px; min-width: 32px; }
+  .lang button { padding: 4px 7px; font-size: 12px; }
+}
+/* phone turned sideways (short screen): header and section chips scroll away instead of covering the page */
+@media (max-height: 500px) and (orientation: landscape) {
+  .top { position: static; }
+  .side { position: static; }
+  .clinic, .qitem { scroll-margin-top: 12px; }
+}
+
 @media print {
   .top, .side, .foot, .btn { display: none !important; }
   .layout { display: block; }
