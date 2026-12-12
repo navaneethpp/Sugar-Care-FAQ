@@ -89,13 +89,24 @@ button { font: inherit; color: inherit; }
 .theme button:hover { color: var(--mist); }
 .theme button[aria-pressed="true"] { background: var(--obsidian); color: var(--paper); box-shadow: inset 0 0 0 1px var(--smoke); font-weight: 510; }
 .theme svg { width: 16px; height: 16px; flex: none; }
+/* Ionicons: 1em square, take the text colour */
+.ic { width: 1em; height: 1em; flex: none; display: inline-block; vertical-align: -0.14em; fill: currentColor; stroke: currentColor; }
+.brand-mark .ic { width: 18px; height: 18px; vertical-align: 0; }
+.search-icon .ic { display: block; width: 18px; height: 18px; }
+.q-clear .ic { width: 20px; height: 20px; vertical-align: middle; }
+.chev .ic { display: block; width: 18px; height: 18px; }
+.nav-icon .ic { display: block; margin: 0 auto; color: var(--fog); }
+a[aria-current="page"] .nav-icon .ic, .tile .nav-icon .ic { color: inherit; }
+h1 > .ic { color: var(--fog); margin-right: 2px; }
+.tag { display: inline-flex; align-items: center; gap: 5px; }
+.test-note .ic, .time .ic { margin-right: 4px; }
 .lang button[aria-pressed="true"] { background: var(--obsidian); color: var(--paper); box-shadow: inset 0 0 0 1px var(--smoke); font-weight: 510; }
 .search-wrap { position: relative; margin-top: 10px; max-width: 900px; }
 .search-wrap input { width: 100%; font: inherit; font-size: 16px; color: var(--paper); padding: 12px 44px 12px 42px; background: var(--input-bg);
   border: 1px solid var(--smoke); border-radius: var(--r-btn); }
 .search-wrap input::placeholder, .lab-search input::placeholder { color: var(--fog); }
 .search-wrap input:focus { border-color: var(--mist); outline: none; background: var(--input-bg-focus); }
-.search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-52%); font-size: 20px; color: var(--fog); }
+.search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--fog); line-height: 0; }
 .q-clear { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); border: 0; background: transparent; width: 40px; height: 40px; border-radius: var(--r-btn); cursor: pointer; color: var(--fog); font-size: 16px; }
 .q-clear:hover { background: var(--obsidian); color: var(--paper); }
 #q::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }

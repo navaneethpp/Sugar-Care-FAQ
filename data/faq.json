@@ -5,70 +5,70 @@
     {
       "id": "clinics",
       "type": "clinics",
-      "icon": "📍",
+      "icon": "location-outline",
       "en": "Clinics & directions",
       "ml": "ക്ലിനിക്കുകളും വഴിയും"
     },
     {
       "id": "labprices",
       "type": "labprices",
-      "icon": "🧪",
+      "icon": "flask-outline",
       "en": "Lab test prices",
       "ml": "ലാബ് ടെസ്റ്റ് നിരക്ക്"
     },
     {
       "id": "fasting",
       "type": "faq",
-      "icon": "🍽️",
+      "icon": "restaurant-outline",
       "en": "Before a test (fasting)",
       "ml": "ടെസ്റ്റിന് മുമ്പ് (ഫാസ്റ്റിംഗ്)"
     },
     {
       "id": "about",
       "type": "faq",
-      "icon": "🏥",
+      "icon": "business-outline",
       "en": "About SugarCARE",
       "ml": "SugarCARE-നെ കുറിച്ച്"
     },
     {
       "id": "timings",
       "type": "faq",
-      "icon": "🕘",
+      "icon": "time-outline",
       "en": "Timings & booking",
       "ml": "സമയവും ബുക്കിംഗും"
     },
     {
       "id": "fees",
       "type": "faq",
-      "icon": "₹",
+      "icon": "cash-outline",
       "en": "Fees, payment & medicines",
       "ml": "ഫീസ്, പേയ്മെന്റ്, മരുന്ന്"
     },
     {
       "id": "lab",
       "type": "faq",
-      "icon": "🩸",
+      "icon": "water-outline",
       "en": "Lab tests & reports",
       "ml": "ലാബ് ടെസ്റ്റും റിപ്പോർട്ടും"
     },
     {
       "id": "visit",
       "type": "faq",
-      "icon": "🎒",
+      "icon": "bag-handle-outline",
       "en": "Before the visit",
       "ml": "വരുന്നതിന് മുമ്പ്"
     },
     {
       "id": "food",
       "type": "faq",
-      "icon": "🥗",
+      "icon": "nutrition-outline",
       "en": "Food & diet",
       "ml": "ഭക്ഷണം"
     },
     {
       "id": "health",
       "type": "faq",
-      "icon": "⚠️",
+      "icon": "warning-outline",
       "en": "Health questions (doctor)",
       "ml": "ആരോഗ്യ ചോദ്യങ്ങൾ (ഡോക്ടർ)"
     }

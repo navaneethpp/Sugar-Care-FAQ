@@ -32,6 +32,12 @@ Copy one whole question block in `data/faq.json` (from `{` to `},`), paste it be
 - `"keywords"`: words callers type, in Manglish too (e.g. `rate ethra, fees, charge`) — this is what makes search find it
 - `"note"`: an optional tip for staff (not read to the patient)
 
+### Section icons
+
+Each section in `"departments"` (top of `data/faq.json`) has an `"icon"`. It is an [Ionicons](https://ionic.io/ionicons) name. These names work now:
+`location-outline`, `flask-outline`, `restaurant-outline`, `business-outline`, `time-outline`, `cash-outline`, `water-outline`, `bag-handle-outline`, `nutrition-outline`, `warning-outline`, `call-outline`, `home-outline`, `map-outline`, `train-outline`, `car-outline`, `checkmark-outline`, `alert-outline`, `help-outline`.
+Any other name shows as plain text. To use a new icon, a developer must add it to the icon list at the top of `index.html`.
+
 ### Add or change a lab price
 
 In `data/lab-tests.json`, find the test and add the clinic inside `"prices"`:

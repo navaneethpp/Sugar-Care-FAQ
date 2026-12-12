@@ -188,6 +188,11 @@
     return res;
   }
 
+  // ---------- icons (Ionicons sprite in index.html) ----------
+  function ic(name) { return '<svg class="ic" aria-hidden="true" focusable="false"><use href="#ion-' + name + '"></use></svg>'; }
+  // a section's "icon" in faq.json is an Ionicons name; anything not in the sprite (e.g. an emoji) is shown as text
+  function deptIcon(d) { var n = String(d.icon || ''); return document.getElementById('ion-' + n) ? ic(n) : esc(n); }
+
   // ---------- colour theme: system (default) / light / dark ----------
   function applyTheme() {
     var root = document.documentElement;
@@ -213,7 +218,7 @@
   function renderNav() {
     $('#nav').innerHTML = DATA.faq.departments.map(function (d) {
       return '<li><a href="#/d/' + esc(d.id) + '" data-dept="' + esc(d.id) + '">' +
-        '<span class="nav-icon" aria-hidden="true">' + esc(d.icon) + '</span>' +
+        '<span class="nav-icon" aria-hidden="true">' + deptIcon(d) + '</span>' +
         '<span class="nav-text"><span class="nav-en">' + esc(d.en) + '</span><span class="nav-ml ml" lang="ml">' + esc(d.ml) + '</span></span>' +
         '<span class="count" aria-label="' + deptCount(d) + ' items">' + deptCount(d) + '</span></a></li>';
     }).join('');
@@ -258,7 +263,7 @@
     var html = '<h1>What does the caller want to know?<span class="ml" lang="ml">വിളിക്കുന്നയാൾക്ക് എന്താണ് അറിയേണ്ടത്?</span></h1>' +
       '<p class="sub">Type in the search box above, or pick a section. Tap a question to see the answer.</p>' +
       '<div class="tiles">' + DATA.faq.departments.map(function (d) {
-        return '<a class="card tile" href="#/d/' + esc(d.id) + '"><span class="nav-icon" aria-hidden="true">' + esc(d.icon) + '</span>' +
+        return '<a class="card tile" href="#/d/' + esc(d.id) + '"><span class="nav-icon" aria-hidden="true">' + deptIcon(d) + '</span>' +
           '<span class="nav-text"><span class="nav-en">' + esc(d.en) + '</span><span class="nav-ml ml" lang="ml">' + esc(d.ml) + '</span></span></a>';
       }).join('') + '</div>' +
       '<h2>Most asked</h2><div class="qlist">' + common.map(function (q) { return qItem(q, ''); }).join('') + '</div>';
@@ -267,9 +272,9 @@
 
   // ---------- FAQ ----------
   var STATUS = {
-    green: { icon: '✓', en: 'Read out as written', ml: 'അതുപോലെ വായിക്കാം' },
-    amber: { icon: '!', en: 'General answer — not yet signed off; offer the dietitian / coordinator', ml: 'പൊതു മറുപടി' },
-    red: { icon: '✕', en: 'Health question — don’t advise. Read this, then book a coordinator call-back', ml: 'ഉപദേശം നൽകരുത്' }
+    green: { icon: 'checkmark-outline', en: 'Read out as written', ml: 'അതുപോലെ വായിക്കാം' },
+    amber: { icon: 'alert-outline', en: 'General answer — not yet signed off; offer the dietitian / coordinator', ml: 'പൊതു മറുപടി' },
+    red: { icon: 'close-outline', en: 'Health question — don’t advise. Read this, then book a coordinator call-back', ml: 'ഉപദേശം നൽകരുത്' }
   };
   function qItem(q, query) {
     var open = !!S.open[q.id];
@@ -280,7 +285,7 @@
     var panel = '';
     if (open) {
       panel = '<div class="qpanel" id="p-' + esc(q.id) + '">' +
-        '<span class="status ' + esc(q.status) + '"><span aria-hidden="true">' + st.icon + '</span>' + esc(st.en) + '</span>' +
+        '<span class="status ' + esc(q.status) + '">' + ic(st.icon) + '' + esc(st.en) + '</span>' +
         (!String(q.a_ml || '').trim() && !String(q.a_en || '').trim()
           ? '<div class="notice warn"><p><b>Answer not added yet.</b> Don\'t guess — see the note below.</p></div>'
           : (showML() && String(q.a_ml || '').trim() ? answerBlock('ml', 'മലയാളം', q.a_ml, query, q.id) : '') +
@@ -290,7 +295,7 @@
     }
     return '<div class="card qitem" data-q="' + esc(q.id) + '">' +
       '<button type="button" class="qbtn" aria-expanded="' + open + '" aria-controls="p-' + esc(q.id) + '" data-toggle="' + esc(q.id) + '">' +
-      '<span class="qnum">Q' + esc(n) + '</span><span class="qtext">' + qt + '</span><span class="chev" aria-hidden="true">›</span></button>' +
+      '<span class="qnum">Q' + esc(n) + '</span><span class="qtext">' + qt + '</span><span class="chev" aria-hidden="true">' + ic('chevron-forward-outline') + '</span></button>' +
       panel + '</div>';
   }
   function answerBlock(lang, label, text, query, id) {
@@ -301,9 +306,9 @@
   }
   function qLinks(q) {
     var l = [];
-    if (q.id === 'q12' || q.id === 'q19') l.push('<a class="btn" href="#/d/labprices">🧪 Open lab test prices</a>');
-    if (q.id === 'q5' || q.id === 'q8' || q.id === 'q10') l.push('<a class="btn" href="#/d/clinics">📍 Open clinic timings & directions</a>');
-    if (q.id === 'q18') l.push('<a class="btn" href="#/d/fasting">🍽️ See every test that needs fasting</a>');
+    if (q.id === 'q12' || q.id === 'q19') l.push('<a class="btn" href="#/d/labprices">' + ic('flask-outline') + 'Open lab test prices</a>');
+    if (q.id === 'q5' || q.id === 'q8' || q.id === 'q10') l.push('<a class="btn" href="#/d/clinics">' + ic('location-outline') + 'Open clinic timings & directions</a>');
+    if (q.id === 'q18') l.push('<a class="btn" href="#/d/fasting">' + ic('restaurant-outline') + 'See every test that needs fasting</a>');
     var here = location.hash.split('/').slice(0, 3).join('/');
     l = l.filter(function (x) { return x.indexOf('href="' + here + '"') < 0; });
     return l.length ? '<div class="links">' + l.join('') + '</div>' : '';
@@ -315,7 +320,7 @@
     if (d.type === 'clinics') return renderClinics(openQ);
     if (d.type === 'labprices') return renderLabs(openQ);
     var qs = DATA.faq.questions.filter(function (q) { return (q.depts || []).indexOf(id) >= 0; });
-    var html = '<h1>' + esc(d.icon) + ' ' + esc(d.en) + '<span class="ml" lang="ml">' + esc(d.ml) + '</span></h1>';
+    var html = '<h1>' + deptIcon(d) + ' ' + esc(d.en) + '<span class="ml" lang="ml">' + esc(d.ml) + '</span></h1>';
     if (id === 'health') html += '<div class="notice err"><p><b>Callers must not give medical advice.</b> For these questions, read the reply below and create a call-back for the coordinator. If the caller has very low sugar, dizziness, fainting, chest pain or breathlessness: tell them to go to the nearest hospital now.</p></div>';
     if (id === 'food') html += '<div class="notice warn"><p>These are general food answers. They are waiting for the dietitian\'s sign-off. For a personal diet plan, offer a dietitian visit.</p></div>';
     if (id === 'fasting') html += fastingSummary();
@@ -347,9 +352,9 @@
   function clinicList() { return DATA.clinics.clinics.filter(function (c) { return c.id !== 'online'; }); }
   function clinicName(id) { var c = DATA.clinics.clinics.filter(function (x) { return x.id === id; })[0]; return c ? c.name_en : id; }
   function fastTag(f) {
-    if (f === 'yes') return '<span class="tag fast">🍽️ Fasting 8–10 h</span>';
-    if (f === 'after_food') return '<span class="tag after">⏱ 2 h after food</span>';
-    if (f === 'no') return '<span class="tag nofast">✓ No fasting</span>';
+    if (f === 'yes') return '<span class="tag fast">' + ic('restaurant-outline') + 'Fasting 8–10 h</span>';
+    if (f === 'after_food') return '<span class="tag after">' + ic('time-outline') + '2 h after food</span>';
+    if (f === 'no') return '<span class="tag nofast">' + ic('checkmark-outline') + 'No fasting</span>';
     return '<span class="tag">Fasting: not set — ask lab</span>';
   }
   function labMatches(t) {
@@ -362,7 +367,7 @@
   function renderLabs(testId) {
     if (testId) { var tt = DATA.labs.tests.filter(function (t) { return t.id === testId; })[0]; if (tt) { S.labQuery = tt.name.split(' (')[0]; S.labGroup = ''; } }
     var groups = []; DATA.labs.tests.forEach(function (t) { if (groups.indexOf(t.group) < 0) groups.push(t.group); });
-    var html = '<h1>🧪 Lab test prices<span class="ml" lang="ml">ലാബ് ടെസ്റ്റ് നിരക്ക്</span></h1>' +
+    var html = '<h1>' + ic('flask-outline') + ' Lab test prices<span class="ml" lang="ml">ലാബ് ടെസ്റ്റ് നിരക്ക്</span></h1>' +
       '<p class="sub">Prices are different at each clinic. Always ask which clinic first, then quote only that clinic\'s price.</p>' +
       '<p class="step" id="step1">Step 1 · Which clinic?</p>' +
       '<div class="chips" role="group" aria-labelledby="step1">' + clinicList().map(function (c) {
@@ -387,13 +392,13 @@
   function testCard(t) {
     var p = S.clinic ? (t.prices || {})[S.clinic] : null;
     var meta = fastTag(t.fasting);
-    if (p && p.where) meta += '<span class="tag' + (p.where === 'Outside lab' ? ' out' : '') + '">' + (p.where === 'Outside lab' ? '🚚 Sent to outside lab' : '🏠 Done in clinic lab') + '</span>';
-    if (p && p.time) meta += '<span class="tag">⏱ Result in ' + esc(p.time) + '</span>';
+    if (p && p.where) meta += '<span class="tag' + (p.where === 'Outside lab' ? ' out' : '') + '">' + (p.where === 'Outside lab' ? ic('car-outline') + 'Sent to outside lab' : ic('home-outline') + 'Done in clinic lab') + '</span>';
+    if (p && p.time) meta += '<span class="tag">' + ic('time-outline') + 'Result in ' + esc(p.time) + '</span>';
     var others = Object.keys(t.prices || {}).filter(function (c) { return c !== S.clinic; });
     return '<div class="card test">' +
       '<div class="test-name">' + esc(t.name) + (showML() ? '<span class="ml" lang="ml">' + esc(t.ml) + '</span>' : '') + '</div>' +
       priceBlock(t) + '<div class="meta">' + meta + '</div>' +
-      (p && p.note ? '<div class="test-note">⚠ ' + esc(p.note) + '</div>' : '') +
+      (p && p.note ? '<div class="test-note">' + ic('warning-outline') + ' ' + esc(p.note) + '</div>' : '') +
       (others.length ? '<details class="others"><summary>Price at other clinics (' + others.length + ')</summary><table><tbody>' +
         others.map(function (c) { var o = t.prices[c]; return '<tr><td>' + esc(clinicName(c)) + (o.where === 'Outside lab' ? ' · outside lab' : '') + '</td><td>' + rupees(o.price) + '</td></tr>'; }).join('') +
         '</tbody></table><p class="sub" style="margin:6px 0 0">Only for checking — quote the caller\'s own clinic.</p></details>' : '') +
@@ -417,7 +422,7 @@
   function renderClinics(focusId) {
     var B = DATA.clinics.booking || {};
     var cs = DATA.clinics.clinics;
-    var html = '<h1>📍 Clinics & directions<span class="ml" lang="ml">ക്ലിനിക്കുകളും വഴിയും</span></h1>' +
+    var html = '<h1>' + ic('location-outline') + ' Clinics & directions<span class="ml" lang="ml">ക്ലിനിക്കുകളും വഴിയും</span></h1>' +
       '<div class="notice info">' + (showML() ? '<p class="ml" lang="ml">' + esc(B.note_ml) + '</p>' : '') + (showEN() ? '<p>' + esc(B.note_en) + '</p>' : '') + '</div>' +
       '<div class="chips" role="group" aria-label="Jump to clinic">' + cs.map(function (c) { return '<a class="chip" style="text-decoration:none;color:inherit" href="#/d/clinics/' + esc(c.id) + '">' + esc(c.name_en) + '</a>'; }).join('') + '</div>' +
       '<div class="clinics">' + cs.map(clinicCard).join('') + '</div>';
@@ -427,21 +432,21 @@
   function clinicCard(c) {
     var reach = '';
     if (c.reach_en || c.reach_ml) {
-      reach = '<div class="reach"><div class="reach-title">🚉 How to reach' + (c.reach_check ? ' <span class="confirm">Draft — clinic staff to confirm</span>' : '') + '</div>' +
+      reach = '<div class="reach"><div class="reach-title">' + ic('train-outline') + ' How to reach' + (c.reach_check ? ' <span class="confirm">Draft — clinic staff to confirm</span>' : '') + '</div>' +
         (showEN() && c.reach_en ? '<div>' + esc(c.reach_en) + '</div>' : '') + (showML() && c.reach_ml ? '<div class="ml" lang="ml">' + esc(c.reach_ml) + '</div>' : '') + '</div>';
-    } else if (c.id !== 'online') reach = '<div class="reach"><div class="reach-title">🚉 How to reach</div><div>Not added yet. Send the map link, or ask the clinic.</div></div>';
+    } else if (c.id !== 'online') reach = '<div class="reach"><div class="reach-title">' + ic('train-outline') + ' How to reach</div><div>Not added yet. Send the map link, or ask the clinic.</div></div>';
     var copyAddr = c.name_en + '\n' + c.address_en + (c.map ? '\nMap: ' + c.map : '');
     return '<article class="card clinic" id="clinic-' + esc(c.id) + '" tabindex="-1" aria-labelledby="h-' + esc(c.id) + '">' +
       '<div><h2 id="h-' + esc(c.id) + '">' + esc(c.name_en) + '<span class="ml" lang="ml">' + esc(c.name_ml) + '</span></h2><div class="district">' + esc(c.district) + '</div></div>' +
       '<p class="addr">' + (showEN() ? esc(c.address_en) : '') + (showML() ? '<span class="ml" lang="ml">' + esc(c.address_ml) + '</span>' : '') + '</p>' +
-      c.doctors.map(function (d) { return '<div class="doc"><b>' + esc(d.name) + '</b>' + (d.qual ? '<span class="qual">' + esc(d.qual) + '</span>' : '') + d.time.split(' · ').map(function (t) { return '<div class="time">🕘 ' + esc(t) + '</div>'; }).join('') + '</div>'; }).join('') +
+      c.doctors.map(function (d) { return '<div class="doc"><b>' + esc(d.name) + '</b>' + (d.qual ? '<span class="qual">' + esc(d.qual) + '</span>' : '') + d.time.split(' · ').map(function (t) { return '<div class="time">' + ic('time-outline') + ' ' + esc(t) + '</div>'; }).join('') + '</div>'; }).join('') +
       (c.dietitians ? '<div class="doc"><span class="qual">Dietitian / coordinator:</span> ' + esc(c.dietitians) + '</div>' : '') +
       (c.facilities_en ? '<div class="qual">' + esc(c.facilities_en) + '</div>' : '') +
       reach +
       (c.note ? '<div class="staff-note"><b>For staff:</b> ' + esc(c.note) + '</div>' : '') +
       '<div class="cl-actions">' +
-      (c.map ? '<a class="btn primary" href="' + esc(c.map) + '" target="_blank" rel="noopener">Open map</a>' : '') +
-      c.phones.map(function (p) { return '<a class="btn" href="tel:+91' + esc(String(p).replace(/\D/g, '')) + '">📞 ' + esc(phoneFmt(p)) + '</a>'; }).join('') +
+      (c.map ? '<a class="btn primary" href="' + esc(c.map) + '" target="_blank" rel="noopener">' + ic('map-outline') + 'Open map</a>' : '') +
+      c.phones.map(function (p) { return '<a class="btn" href="tel:+91' + esc(String(p).replace(/\D/g, '')) + '">' + ic('call-outline') + esc(phoneFmt(p)) + '</a>'; }).join('') +
       '<button type="button" class="btn" data-copytext="' + esc(copyAddr) + '">Copy address + map</button>' +
       '</div></article>';
   }
